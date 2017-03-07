@@ -15,7 +15,7 @@ The plot of the game takes place in 2090 when planet Earth is attack by the alie
 #TEAM MEMBERS
 
 1. Ivan Drofiak
- - Github:
+ - Github: https://github.com/FurryGhoul
  - Management
 
 
@@ -32,3 +32,5 @@ The plot of the game takes place in 2090 when planet Earth is attack by the alie
 4. Albert Mas
  - Github:
  - QA
+
+#INDEX
