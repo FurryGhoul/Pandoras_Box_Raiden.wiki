@@ -20,17 +20,22 @@ The plot of the game takes place in 2090 when planet Earth is attack by the alie
 
 
 2. Genis Bayo
- - Github:
+ - Github: https://github.com/retsnom9
  - Art/Design 
 
 
 3. Lucas Garcia
- - Github:
+ - Github: https://github.com/Skyway666
  - Code 
 
 
 4. Albert Mas
- - Github:
+ - Github: https://github.com/albermas
  - QA
 
 #INDEX
+1. [Art](https://github.com/FurryGhoul/Pandoras_Box_Raiden/wiki/Art)
+2. [Audio](https://github.com/FurryGhoul/Pandoras_Box_Raiden/wiki/Audio)
+3. [Design](https://github.com/FurryGhoul/Pandoras_Box_Raiden/wiki/Design)
+4. [General Analysis](https://github.com/FurryGhoul/Pandoras_Box_Raiden/wiki/General-Analysis)
+5. [UI](https://github.com/FurryGhoul/Pandoras_Box_Raiden/wiki/UI)
