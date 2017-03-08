@@ -19,12 +19,12 @@ The plot of the game takes place in 2090 when planet Earth is attack by the alie
  - Management
 
 
-2. Genis Bayo
+2. Genís Bayó
  - Github: https://github.com/retsnom9
  - Art/Design 
 
 
-3. Lucas Garcia
+3. Lucas García
  - Github: https://github.com/Skyway666
  - Code 
 
