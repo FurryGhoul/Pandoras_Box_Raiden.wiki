@@ -4,7 +4,11 @@
 
 #Analysis of each level
 ##Stage 1
+###Physical Layout
 
+The level starts in an aircraft in the middle of the sea, but quickly turns into a forest, that by the end is a desert.
+
+###Enemies  
 ![](https://i.gyazo.com/1af8e842bf798ab6e533625f3f2f9fcf.png)  
 1. Light shooter: They appear on the screen, then shoot a bullet and go away. They are killed with one hit.
 
@@ -19,4 +23,16 @@
 
 ![](https://i.gyazo.com/89f6fd12c38b24760721da225fdfefc5.png)  
 5. Mega Tanks: They move just in one direction, and perform circular bursts of bullets every 2 seconds. If the player ignores them, they will disappear from behind. If the player collides with them, nothing will happen, as they are supposed to be in the ground. They are killed with 30 bullets.
+
+![](https://i.gyazo.com/d2652f5e2a9ccb6f99a47b0ed1c59f19.png)  
+6. Turrets: They act like tanks but don’t move at any time. They are killed with 4 bullets.
+
+![](https://i.gyazo.com/73b2bab291541f804c5c37c6ccb7d566.png)  
+7. Heavy shooters: They are as big as medium shooters, but deliver a way bigger burst. They shoot double rows of bullets which can be destroyed by the player ones. If the player ignores them, they will remain in the screen until the final boss is killed. They are killed with 30 bullets. 
+
+![](https://i.gyazo.com/ccea21369bd122df3e525bd309dc7694.png)  
+8. Mines: They remain in the middle of the screen, and if they are killed or explode by themselves, they will deliver a circular bullet attack. They are killed with 4 bullets.
+
+![](https://i.gyazo.com/b7b55254485b1fb69709be97db1116ac.png)  
+9. Boss 1: The First boss battle consists of two enormous tanks that shoot bullets from their left, right, down-left and down-right sporadically.  First, the players encounters one tank, and it moves backward following train tracks until he joins another one like him. Then the camera stops and the player has to face two tanks at the same time. Every few seconds the tanks deliver an attack which consists on a row of bullets that would hit the player one after the other and another row which is perpendicular to the first one and intersects with the first bullet of the first row. They won’t kill the player upon contact as they are in the ground. If the player ignores them, he will pass to the next level eventually after a while. They are killed with 155 hits. No boss kills the player upon contact.
 
