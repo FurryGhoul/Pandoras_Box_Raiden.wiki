@@ -14,9 +14,9 @@
 ![](https://i.gyazo.com/eb3ebb15c065d0c6f09b0d07cf4d4bd3.png)  
 3. Tank: The tanks are in the ground. They move with a defined route in the ground which makes sense with the physical layout. They shoot sporadically and with not much cadence, but won’t stop shooting until they are killed or the player advances in the level. Tanks won’t kill the player upon contact, as they are supposed to be on the ground while the player is flying. You can destroy the tank’s turret with 2 hits and the tank will still move, but you can kill the enemy by shooting it one more time.
 
-![](https://i.gyazo.com/dcd604869220eea55da0f2bb4dc88fd5.png)
+![](https://i.gyazo.com/dcd604869220eea55da0f2bb4dc88fd5.png)  
 4. Medium shooters: They are way bigger than light shooters, and shoot two rows of bullets every few seconds. If the player ignores them, they will disappear and appear from behind. If they are ignored once again they won’t appear anymore. It takes 21 hits to take them down.
 
-![](https://i.gyazo.com/89f6fd12c38b24760721da225fdfefc5.png)
+![](https://i.gyazo.com/89f6fd12c38b24760721da225fdfefc5.png)  
 5. Mega Tanks: They move just in one direction, and perform circular bursts of bullets every 2 seconds. If the player ignores them, they will disappear from behind. If the player collides with them, nothing will happen, as they are supposed to be in the ground. They are killed with 30 bullets.
 
