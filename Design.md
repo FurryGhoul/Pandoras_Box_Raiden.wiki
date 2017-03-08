@@ -3,3 +3,20 @@
 
 
 #Analysis of each level
+##Stage 1
+
+![](https://i.gyazo.com/1af8e842bf798ab6e533625f3f2f9fcf.png)  
+1. Light shooter: They appear on the screen, then shoot a bullet and go away. They are killed with one hit.
+
+![](https://i.gyazo.com/18f57ab8cc648cce3737d71ccd146cee.png)  
+2. Bonus plane: It’s an arrow shaped plane which shoots three bullets at once with an arc shape. If the player manages to destroy it, the plane will drop a powerup. They are killed with 17 hits:
+
+![](https://i.gyazo.com/eb3ebb15c065d0c6f09b0d07cf4d4bd3.png)  
+3. Tank: The tanks are in the ground. They move with a defined route in the ground which makes sense with the physical layout. They shoot sporadically and with not much cadence, but won’t stop shooting until they are killed or the player advances in the level. Tanks won’t kill the player upon contact, as they are supposed to be on the ground while the player is flying. You can destroy the tank’s turret with 2 hits and the tank will still move, but you can kill the enemy by shooting it one more time.
+
+![](https://i.gyazo.com/dcd604869220eea55da0f2bb4dc88fd5.png)
+4. Medium shooters: They are way bigger than light shooters, and shoot two rows of bullets every few seconds. If the player ignores them, they will disappear and appear from behind. If they are ignored once again they won’t appear anymore. It takes 21 hits to take them down.
+
+![](https://i.gyazo.com/89f6fd12c38b24760721da225fdfefc5.png)
+5. Mega Tanks: They move just in one direction, and perform circular bursts of bullets every 2 seconds. If the player ignores them, they will disappear from behind. If the player collides with them, nothing will happen, as they are supposed to be in the ground. They are killed with 30 bullets.
+
