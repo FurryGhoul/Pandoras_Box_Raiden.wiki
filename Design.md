@@ -3,6 +3,7 @@
 
 
 #Analysis of each level
+
 ##Stage 1
 ###Physical Layout
 
@@ -203,7 +204,7 @@ Hard Light Shooters: They shoot 1 bullet every second, and disappear after havin
 Large Canon: They shoot rows of bullets every 3 seconds, and can only rotate 90 degrees. They die with 25 hits and give 2500 points. (Reredactado)
 
 ![](putlink)
-*Boss 8*: The boss consists of various parts, as it can be seen in the picture. First, the player encounters the “part 1” which goes back and shoots circular bursts of bullets while the part 2 assembles to the part 1. Then the Boss reaches all the other parts and assembles with the rest of it. Each part has different attack patterns, gives different amount of points and takes different amount of hits to take them down, so I’ll allow myself to explain it one by one.
+**Boss 8**: The boss consists of various parts, as it can be seen in the picture. First, the player encounters the “part 1” which goes back and shoots circular bursts of bullets while the part 2 assembles to the part 1. Then the Boss reaches all the other parts and assembles with the rest of it. Each part has different attack patterns, gives different amount of points and takes different amount of hits to take them down, so I’ll allow myself to explain it one by one.
 Part 4: It is an “In-out turret” that shoot arc shaped bursts of 3 bullets every 2 seconds. They die with 40 hits and give 250 points
 Part 3: This part just spawns another “Part 2” whenever this one is destroyed. It dies with 55 hits and gives 2500 points. When this part is destroyed, it stops spawning “Part 2”, and when both are destroyed, part 1 starts moving.
 Part 2: Part two consists of two pieces that are the same, but when one is destroyed, the previous one substitutes it and “Part 3” spawns another one. Both parts 2 shoot a single bullet directed to the player every second(counting that we have 2 Part 2, there is a total of 4 bullets/second). Every piece dies with 50 hits and gives 400 points. 
