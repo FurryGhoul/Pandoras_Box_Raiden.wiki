@@ -128,7 +128,7 @@ Boss 4: This boss consists of multiple turrets. There are some moving turrets at
 ##Stage5
 ###Physical layout
 
-Is a military base with some water zones.
+Is a military base with some water zones (the music changes).
 
 ###Enemies
 
