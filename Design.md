@@ -277,7 +277,7 @@ Part 1: This is the core of the boss. In its first phase he shoots double bullet
 
 ##Basic mechanics
 
-The player is basically able to move in all the posible directions of a 2D plane, shoot and throw bombs. The player can decide where to be in the screen that he is able to see, and even go a bit further to the left or right in certain situations, but he can't overextend the limits marked by the width of the map and the speed of the scrolling.
+The player is basically able to move in all the posible directions of a 2D plane, shoot and throw bombs. The player can decide where to be in the screen that he is able to see, and even go a bit further to the left or right in certain situations, but he can't overextend the limits marked by the width of the map and the speed of the scrolling. The player can also shoot or throw bombs. Player's bullets are infinite, and are the basic tool in order to fight enemies. After a short delay after using the bomb, it will explode, creating an area for 3 seconds. In that area, enemy bullets are destroyed, and enemies within the bomb area will take 7 hits of damage.
 
 ##Obstacles and objectives
 
@@ -287,7 +287,40 @@ The player is basically able to move in all the posible directions of a 2D plane
 
 The player can catch two types of "good" objects: Bonus objects and powerups.
 
+#Bonus objects
+
+Those are objects which increase the puntuation of the player when the player collides with them:
+
+**Medalls**:
+
+
+**Little Samurai**:
+
+
+**Dragon**: 
+
+#Powerups
+
+This objects increase the atack of the player when the player collides with them. They are divided into two categoryes, and each one has two different powerups. If the same powerup is picked up by the player twice, it will level up, increasing the player's attack power.
+
+**Multiple shot**:
+
+
+**Laser shot**:
+
+
+**Normal Missile**:
+
+
+**Heat Missile**:
+
 ##Controlls
 
 The game consists of 6 imputs: UP, DOWN, LEFT, RIGHT, BUTTON 1 and BUTTON 2. 
+
+-Pressing the directional imputs, will allaw the player to move around the screen.
+
+-Pressing "BUTTON 1", will allow the player to shoot. (Button mashing will allaw the player to shoot faster)
+
+-Pressing "BUTTON 2", will allow the player to throw a bomb in case there is a bomb to throw.
 
