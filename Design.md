@@ -79,9 +79,9 @@ The level starts in what seems to be a military base. Then, the player has to pa
 
 ###Repeated enemies
 
-**Tanks**
-**Bonus plane**
-**Mega Tank**
+**Tanks**, 
+**Bonus plane**, 
+**Mega Tank**, 
 **Medium Shooters**
 
 ##Stage 3
