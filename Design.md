@@ -149,3 +149,42 @@ Destroyable shot tanks: They act like tanks and have the same life but shoot bul
 
 ![](https://i.gyazo.com/e924f3450147eb5887cee6cfed6da018.png)  
 Boss 5: It is a big tank which has 3 parts at first that shoot individually. The side wings have two “In-out turrets” each one. Each turret performs a double shot every time they come out, and the come out every second. You can shoot them whether they are in or out. The wings are killed with 60 shots each one, and once they are killed they give 540 points, each wing is substituted by an “In-out turret” that shoots triple arc shaped bursts every 2 seconds. They are destroyed only when the whole boss is destroyed. The central part is the core of the boss, once it is destroyed, the boss fight ends. It consists of a central turret that shots single bullets every second and 2 in and out turrets in the side that shoot individual bullets every time they come out, and they come out every 2 seconds. It takes 300 hits to destroy the core, and it gives 39880 points. Aside from this, the boss spawns two individual enemies that move by themselves and shoot circular bursts every two seconds. They are killed with 60 hits and give 2060 points. No boss kills the player upon contact.
+
+##Stage 6
+
+###Physical Layout
+
+This level starts in what seems to be a flying aircraft carrier which is destroyed. Then the player goes to the space, where he has to sort some asteroids. When this part ends, the player flies above what seems to be an alien planet. There are fossilized tanks and animals.
+
+###Enemies
+
+![](putlink)
+Asteroid: It crosses the screen in a straight line, and kills the player upon contact. They die with 3 hits. When you destroy it you gain 400 points.
+
+![](putlink)
+Light Shooter Lateral: They act like light shooter kamikazes but are way faster. They die with 1 hit and give 200 points. 
+
+![](putlink)
+Heavy Orange Airship: It is a giant aircraft that appears from the bottom of the screen. In its first attack it drops 6 “mines”, and after it shots two curved rows of bullets. It dies with 140 hits and gives 4000 points.
+
+![](putlink)
+Boss 6: The boss consists of two moving engines that have two heads each one (the 4 heads are the same). The boss always shots single shots towards the player from each head. Each head dies with 100 hits and gives 2500 points. The boss fight ends when the 4 heads are destroyed. 
+
+##Stage 7
+
+###Physical layeout
+The level starts in the space in the middle of nowhere. Then the player flies above what seems to be an special base.
+
+###Enemies
+
+![](putlink)
+4 way propelled planes: They are more or less as big “medium shooters” and shoot 4 individual shots towards the player every two seconds from their “in-out turrets”. They die with 40 hits and gives 2000 points.
+
+![](putlink)
+Light shooters kamikazes (modified): They cross the screen in a straight line and shoot the player once before disappearing and have the same sprite as light shooters kamikazes. They die with one hit and give 130 points.
+
+![](putlink)
+Spider turrets:  They are “In-out turrets” that follow a segment going just in both directions of the same axis. They are in while moving and go out and shoot a single bullet. They die with 4 bullets and give 250.
+
+![](putlink)
+Boss 7: Is a giant ship that has 2 “In-out turrets” in the left and another 2 in the right. They shoot every time they go out, and they go out every 2 seconds and shoot bursts of 3 bullets with no specific shape. The turrets with 100 hits each one. The boss has two “segments” below as it can be seen in the image, and spawns “spider turrets”. There is a central turret that shots curved rows of bullets. This is the core of the boss and dies with 200 hits. If the core is destroyed the boss fight ends, and the player is given 55000 points.
