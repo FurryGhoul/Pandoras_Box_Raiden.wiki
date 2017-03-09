@@ -272,3 +272,22 @@ Part 4: It is an “In-out turret” that shoot arc shaped bursts of 3 bullets e
 Part 3: This part just spawns another “Part 2” whenever this one is destroyed. It dies with 55 hits and gives 2500 points. When this part is destroyed, it stops spawning “Part 2”, and when both are destroyed, part 1 starts moving.
 Part 2: Part two consists of two pieces that are the same, but when one is destroyed, the previous one substitutes it and “Part 3” spawns another one. Both parts 2 shoot a single bullet directed to the player every second(counting that we have 2 Part 2, there is a total of 4 bullets/second). Every piece dies with 50 hits and gives 400 points. 
 Part 1: This is the core of the boss. In its first phase he shoots double bullets in cross and X shape once, then after a second throws V shaped rows of bullets, and then starts the cycle again. This part can be destroyed without destroying parts 2 and 3, and will only do the first phase. However, if parts 2 and 3 are destroyed first, the core will start moving and shooting spiral shaped rows of bullets (partially impossible to doge). Part 1 dies with 675 hits, and gives no points to the player.
+ 
+#Gameplay
+
+##Basic mechanics
+
+The player is basically able to move in all the posible directions of a 2D plane, shoot and throw bombs. The player can decide where to be in the screen that he is able to see, and even go a bit further to the left or right in certain situations, but he can't overextend the limits marked by the width of the map and the speed of the scrolling.
+
+##Obstacles and objectives
+
+  The player will have to face various types of enemies (all of them analised in the *analysis of each level*)  that appear from the sides of the screen. If the player colides with an enemy bullet or other enemies that can kill the player by collision, the player's ship will be destroyed, and respawn in the nearest checkpoint. When all extra lifes are expended, the game is over. The objective is finishing the game by killing the final boss in the 8th stage.
+
+##Bonus objects and powerups
+
+The player can catch two types of "good" objects: Bonus objects and powerups.
+
+##Controlls
+
+The game consists of 6 imputs: UP, DOWN, LEFT, RIGHT, BUTTON 1 and BUTTON 2. 
+
