@@ -287,7 +287,7 @@ The player is basically able to move in all the posible directions of a 2D plane
 
 The player can catch two types of "good" objects: Bonus objects and powerups.
 
-#Bonus objects
+###Bonus objects
 
 Those are objects which increase the puntuation of the player when the player collides with them:
 
@@ -299,7 +299,7 @@ Those are objects which increase the puntuation of the player when the player co
 
 **Dragon**: 
 
-#Powerups
+###Powerups
 
 This objects increase the atack of the player when the player collides with them. They are divided into two categoryes, and each one has two different powerups. If the same powerup is picked up by the player twice, it will level up, increasing the player's attack power.
 
