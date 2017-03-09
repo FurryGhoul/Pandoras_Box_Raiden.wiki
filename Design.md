@@ -44,26 +44,26 @@ The level starts in what seems to be a military base. Then, the player has to pa
 ###Enemies
 
 ![](https://i.gyazo.com/a55decdb1fed4846a14ab6f2da3ce750.png)  
-1. Light shooters kamikazes: These enemies are very similar to light shooters, but insted of leaving upon shooting, they will go against the player and he will have to either kill or doge them. They are killed with 1 hit.
+1. Light shooters kamikazes: These enemies are very similar to light shooters, but insted of leaving upon shooting, they will go against the player and he will have to either kill or doge them. They are killed with 1 hit and give 130.
 
 ![](https://i.gyazo.com/fd4acbc726917eeac1052510bb0c2b86.png)  
 2. Grey tank: They are the same as the tank of stage 1 but with the color changed. 
 
 ![](https://i.gyazo.com/c5185510e3033394bd84981e3b51c230.png)  
-3. Trains: It doesn’t seem to attack you, however you can destroy them and they move like an enemy. They move through train tracks, and have a locomotive and some wagons behind, the number of them varies, with a maximum of 3 and a minimum of 1. Locomotives are killed with 8 hits. When they are killed, the wagons stop moving. Wagons are killed all at the same time with 5 hits.
+3. Trains: It doesn’t seem to attack you, however you can destroy them and they move like an enemy. They move through train tracks, and have a locomotive and some wagons behind, the number of them varies, with a maximum of 3 and a minimum of 1. Locomotives are killed with 8 hits and give 480 points. When they are killed, the wagons stop moving. Individually with 5 hits and give 580 points.
 
 ![](https://i.gyazo.com/90942747059a2816e99a346d826ce36f.png)  
-4. Ships: They are move in one direction and shoot bullets in the same way that tanks. The player is not killed by collision with them, as they are not in the air. They drop a atack bonus when they die. They are killed with 13 hits.
+4. Ships: They move in one direction and shoot bullets in the same way that tanks. The player is not killed by collision with them, as they are not in the air. They drop a atack bonus when they die. They are killed with 13 hits and give 340 points.
 
 ![](https://i.gyazo.com/29ccee5abf1cf92600836ee3ecc364ec.png)  
-5. Long megatank (12): They shoot rows of big bullets. The tank moves backwards while shooting.. The player is not killed by collision with them, as they are not in the air. They are killed with 117 hits.
+5. Long megatank (12): They shoot rows of big bullets. The tank moves backwards while shooting.. The player is not killed by collision with them, as they are not in the air. They are killed with 120 hits and give 880 points.
 
 ![](https://i.gyazo.com/085b90aa17cfa05430b5b0d301718f59.png)  
-6. Kamikazes: Is a light plane, which simply goes straight to the player and kills him upon contact. If the player ignore them, they disappear from behind. They are killed with 1 hit. 
+6. Kamikazes: Is a light plane, which simply goes straight to the player and kills him upon contact. If the player ignores them, they disappear from behind. They are killed with 1 hit and give 130 points.
 
 ![](https://i.gyazo.com/c75a006000a07a5c0e6d19b69688d8b7.png)
 ![](https://i.gyazo.com/5767fdfa0754592150a631c414831204.png)  
-7. Boss 2:  First, he shoots a row of bullets while you still can’t see the enemy.  In a first phase, he shoots spread bullets in a wide line that comes from the middle, then shoots two single shoots that come from the sides. At the same time he spawns kamikazes. You can destroy the side wings, and the attack that previously was double will be only done by one of the wings, as the other one is destroyed. He will still do the attack from the centre. The centre canon can be also destroyed, and he will not be able to shoot the line of spread bullets, but still will shoot from the wings if the player hasn’t destroyed them previously. When all three parts have been destroyed, the boss will stop spawning kamikazes eventually and will do a multiple circular bullet attack that will fill the screen with a bullet hell or shoot 4 rows of bullets that will curve and be parallel to the top and the bottom of the screen. Mines Wings and the central turret are destroyed with 30 hits each one. The ship itself dies with 420 shots. No boss kills the player upon contact.
+7. Boss 2: First, he shoots a row of bullets while you still can’t see the enemy.  In a first phase, he shoots spread bullets in a wide line that comes from the middle, then shoots two single shoots that come from the sides. At the same time he spawns kamikazes. You can destroy the side wings, and the attack that previously was double will be only done by one of the wings, as the other one is destroyed. He will still do the attack from the centre. The centre canon can be also destroyed, and he will not be able to shoot the line of spread bullets, but still will shoot from the wings if the player hasn’t destroyed them previously. When all three parts have been destroyed, the boss will stop spawning kamikazes eventually and will do a multiple circular bullet attack that will fill the screen with a bullet hell or shoot 4 rows of bullets that will curve and be parallel to the top and the bottom of the screen. Mines Wings and the central turret are destroyed with 30 hits. Wings give 730 points each one and the central turret 1100 points. The ship itself dies with 420 shots, and gives 29000 points. No boss kills the player upon contact.
 
 ##Stage 3
 ###Physical Layout
@@ -73,29 +73,29 @@ It starts in a military base (music changes), but quickly it becomes what seems 
 ###Enemies
 
 ![](https://i.gyazo.com/f870eca3c7bc1a948c129e0dc64ab55d.png)  
-1. V Tanks: They are in the ground so won’t kill the player upon contact. They shoot V shaped rows of bullets every two seconds. They only move in one axis. They die with 6 hits. 
+1. V Tanks: They are in the ground so won’t kill the player upon contact. They shoot V shaped rows of bullets every two seconds. They only move in one axis. They die with 6 hits and give 600 points.
 
 ![](https://i.gyazo.com/f92b263f34b0aea56966de1929a946c8.png)  
 2. Ship tanks: They are like normal tanks but travel by water. They are in the ground so won’t kill the enemy upon contact.
 
 ![](https://i.gyazo.com/c5e0d6a4aa68aa19ce5ed1294d50f638.png)  
-3. In-Out turrets: They come out from a sort of hole and shoot one bullet and then go in again. After a second they go out and shoot and so on.Player can shoot them whether they are in or out. The time between going in and out is 2 seconds. They are in the ground so won’t kill the enemy upon contact. They die with 16 hits.
+3. In-Out turrets: They come out from a sort of hole and shoot one bullet and then go in again. After a second they go out and shoot and so on.Player can shoot them whether they are in or out. The time between going in and out is 2 seconds. They are in the ground so won’t kill the enemy upon contact. They die with 16 hits and give 300 points.
 
 ![](https://i.gyazo.com/9e4788444aaa70beceff99ace46b1e9e.png)  
-4. Ships In-Out turrets: They are ships which move horizontally. They contain 2 “In-Out Turrets” that shoot bursts of bullets. They are in the ground so won’t kill the enemy upon contact. In the middle of the ship there is a box that can be destroyed with 24 bullets and sinks the ship killing both In-Out-Turrets.
+4. Ships In-Out turrets: They are ships which move horizontally. They contain 2 “In-Out Turrets” that shoot bursts of bullets. They are in the ground so won’t kill the enemy upon contact. In the middle of the ship there is a box that can be destroyed with 24 bullets and sinks the ship killing both In-Out-Turrets. The whole enemy gives 700 points.
 
 ![](https://i.gyazo.com/543fb7e92aa8b94dcc72187bff00bd3e.png)  
-5. Heavy turrets: They are static in ground and shoot bigger bullets than normal turrets. They are in the ground so won’t kill the enemy upon contact. They die with 4 hits. 
+5. Heavy turrets: They are static in ground and shoot bigger bullets than normal turrets. They are in the ground so won’t kill the enemy upon contact. They die with 4 hits and give 200 points.
 
 ![](https://i.gyazo.com/f4bb87dce0105a5e3368e18b40ba6cd8.png)  
-6. Medium shotgun shooters (19): They are similar in size and shape to medium shooters (they use the same sprite) but resist more and shoot triple bullets by both wings every second. They die with 50 hits.
+6. Medium shotgun shooters (19): They are similar in size and shape to medium shooters (they use the same sprite) but resist more and shoot triple bullets by both wings every second. They die with 50 hits and give 600 points.
 
 ![](https://i.gyazo.com/fe156b4f9254371329090ace78003abd.png)  
-7. Medium ship: They are rectangular shaped ships with a turret in the middle that goes in and out. The turret shoots 8 individual bullets that go towards the player with a very fast cadence every time they go out. Then goes in again and repeats. The time between going in and out is 2 seconds. It only moves vertically. The player is not killed by collision with them, as they are not in the air. They die with 45 hits. 
+7. Medium ship: They are rectangular shaped ships with a turret in the middle that goes in and out. The turret shoots 8 individual bullets that go towards the player with a very fast cadence every time they go out. Then goes in again and repeats. The time between going in and out is 2 seconds. It only moves vertically. The player is not killed by collision with them, as they are not in the air. They die with 45 hits and give 600 points.
 
 ![](https://i.gyazo.com/8521506526e92abe2e9ce6dcb3521b55.png)
 ![](https://i.gyazo.com/549bd464e2e0234148792a131372a4d8.png)   
-Boss 3: It consists in a giant ship with several turrets. The 8 turrets from the front of the ship are turrets that go in and out and shoot double bullets every time they come out they go in and out every second. You can’t shoot them when they are in. They die with 15 bullets. Behind those turrets, in the middle of the ship, there is one big turret that shoots “V” shaped rows of big bullets, and behind this one, in the left and right of the ship there are turrets that go in and out and shoot circular bursts of not much bullets every 2 seconds. This turrets can’t be shot, and are only destroyed when the whole ship is destroyed. The “big middle turret that shoots V shaped rows of big bullets every 2 seconds” is the core of the boss. When all the “in and out double shooting turrets” are destroyed, or the “big middle turret that shoots V shaped rows of big bullets” takes 300 hits, the boss enters in the second phase, in which 5 cannons form half circle and shot bursts of bullets every 2 seconds. Each cannon can be destroyed individually with 30 hits. It will take 100 more hits to the “big middle turret that shoots V shaped rows of big bullets” of the boss in order to take it down. While fighting the boss, “light shooters” and “ship tanks” will also appear. No boss kills the player upon contact.
+Boss 3:: It consists in a giant ship with several turrets. The 8 turrets from the front of the ship are turrets that go in and out and shoot double bullets every time they come out they go in and out every second. You can’t shoot them when they are in. They die with 15 bullets and give 500 points. Behind those turrets, in the middle of the ship, there is one big turret that shoots “V” shaped rows of big bullets, and behind this one, in the left and right of the ship there are turrets that go in and out and shoot circular bursts of not much bullets every 2 seconds. This turrets can’t be shot, and are only destroyed when the whole ship is destroyed. The “big middle turret that shoots V shaped rows of big bullets every 2 seconds” is the core of the boss. When all the “in and out double shooting turrets” are destroyed, or the “big middle turret that shoots V shaped rows of big bullets” takes 300 hits, the boss enters in the second phase, in which 5 cannons form half circle and shot bursts of bullets every 2 seconds. Each cannon can be destroyed individually with 30 hits and give 2000. It will take 100 more hits to the “big middle turret that shoots V shaped rows of big bullets” of the boss in order to take it down. When the boss is down will give 30000 points. While fighting the boss, “light shooters” and “ship tanks” will also appear. No boss kills the player upon contact.
 
 ##Stage 4
 ###Physical Layout
@@ -103,27 +103,27 @@ Boss 3: It consists in a giant ship with several turrets. The 8 turrets from the
 It starts in the desert (the music changes). Then it becomes a forest sometimes and we can see what seem to be ruins of an ancient culture.
 
 ###Enemies
+![](https://i.gyazo.com/131c6065577c0b5bbceee2bdc8aca34a.png)  
+Heavy disc turrets : They shoot destroyable shots every second. They die with 4 shots and give 180 points.
+
 
 ![](https://i.gyazo.com/c510af7ca8dae7e46142c501fbfa6da1.png)  
-Long Tank: They shoot 2 bullets from different positions that go towards the player and can move vertically or horizontally. They are in the ground so won’t kill the enemy upon contact. They die with 40 hits.
+Long Tank: They shoot 2 bullets from different positions that go towards the player and can move vertically or horizontally. They are in the ground so won’t kill the enemy upon contact. They die with 40 hits and give 1080 points.
 
 ![](https://i.gyazo.com/2a91fd24fa716b7c35a2df2733ad7617.png)  
-Desert kamikazes: They act as kamikazes and share their hits but have different sprites.
-
-![](https://i.gyazo.com/131c6065577c0b5bbceee2bdc8aca34a.png)  
-Heavy disc turrets : They shoot destroyable shots every second. They die with 4 shots.
+Desert kamikazes: They act as kamikazes but have different sprites. They give 130 points
 
 ![](https://i.gyazo.com/4bc4f9b4761eb989a3b4a7b63d565cf5.png)  
-Little in-out turrets: They are very small turrets that come out from a hole and shoot one bullet that goes towards the player every 2 seconds. The player is not killed by collision with them, as they are not in the air.  They can be shot whether they are in or out and die with 4 bullets.
+Little in-out turrets: They are very small turrets that come out from a hole and shoot one bullet that goes towards the player every 2 seconds. The player is not killed by collision with them, as they are not in the air.  They can be shot whether they are in or out and die with 4 bullets and give 280 points.
 
 ![](https://i.gyazo.com/6c7bd7e2af23dd1c46cc2ec5d967af9b.png)  
-Light double shooter: Small sized planes that throw V sized rows of bullets every second They die with 25 bullets.
+Light double shooter: Small sized planes that throw V sized rows of bullets every second They die with 25 bullets and give 440 points.
 
 ![](https://i.gyazo.com/42f0db1c114733a0e1ec590c28f8c2ee.png)  
-Multiple turret tank: They have one static turret in each corner another one that moves up and down in the middle that shoots V shaped rows of bullets.  Static turrets are normally covered, but every 3 seconds they are uncovered and two of them shoot rows of bullets towards the player. They move vertically through rails. The player is not killed by collision with them, as they are not in the air. They die with 200 bullets.
+Multiple turret tank: They have one static turret in each corner another one that moves up and down in the middle that shoots V shaped rows of bullets.  Static turrets are normally covered, but every 3 seconds they are uncovered and two of them shoot rows of bullets towards the player. They move vertically through rails. The player is not killed by collision with them, as they are not in the air. They die with 200 bullets and give 3000 points. 
 
 ![](https://i.gyazo.com/bcdf53818d04a30700aec434ae3124d5.png)  
-Boss 4: This boss consists of multiple turrets. There are some moving turrets at left and right that go in and out and shoot every 2 seconds rows of 3 bullets towards the player (130 bullets to kill them) and a big structure that moves up and down with: 2 frontal turrets that shot double rows of destructible projectiles every 2 seconds(they can’t be killed). In the center, we have left and right turrets that shot 4 single shots in cross or X shape every 2 seconds(20 bullets to kill them). Behind those, there are 2 more turrets that shot 3 single shots in arc shape towards the player every 2 seconds (they can’t be shot). In the middle of the  structure there is a shooting point. It takes 150 bullets to destroy it. Once you destroy it, a turret comes out and shoot multiple arc shaped bursts of bullets that can be shot down, left or right. The ones that are thrown down are slightly different and harder to doge. It takes 150 more bullets to kill that big turret, but once destroyed, all the turrets that haven’t been killed before are destroy and the boss fight ends. No boss kills the player upon contact.
+Boss 4: This boss consists of multiple turrets. There are some moving turrets at left and right that go in and out and shoot every 2 seconds rows of 3 bullets towards the player (130 bullets to kill each of them and they give 1780 points) and a big structure that moves up and down with: 2 frontal turrets that shot double rows of destructible projectiles every 2 seconds(they can’t be killed), center left and right turrets that shot 4 single shots in cross or X shape every 2 seconds(20 bullets to kill them and each one gives 3500 points). Behind those, there are 2 more turrets that shot 3 single shots in arc shape towards the player every 2 seconds (they can’t be shot). In the middle of the  structure there is a shooting point. It takes 150 bullets to destroy it. Once you destroy it, a turret comes out and shoot multiple arc shaped bursts of bullets that can be shot down, left or right. The ones that are thrown down are slightly different and harder to doge. It takes 150 more bullets to kill that big turret, but once destroyed, all the turrets that haven’t been killed before are destroyed and the boss fight ends. Killing the core earns the player 30000 points. No boss kills the player upon contact.
 
 ##Stage5
 ###Physical layout
@@ -133,19 +133,19 @@ Is a military base with some water zones.
 ###Enemies
 
 ![](https://i.gyazo.com/f967885cd910cc4c62d066704735acf5.png)  
-Orange light shooters: They are like light shooters but with a different colour. Is different than the light shooter in the sense that stays more time near the player so shoots more than one bullet, but as the light shooter is killed with one hit and leaves if the player ignores it.
+Orange light shooters: They are like light shooters but with a different colour. Is different than the light shooter in the sense that stays more time near the player so shoots more than one bullet, but as the light shooter is killed with one hit and leaves if the player ignores it. It gives 130 points.
 
 ![](https://i.gyazo.com/5400477dd14e9638aca6f463420e2fcc.png)  
-Train Tank: They are tanks that follow rails and have “In out turrets”, that come out every 3 seconds and shot 4 individual bullets that go straight to the player with a high cadence. The player is not killed by collision with them, as they are not in the air. They are killed with 10 hits.
+Train Tank: They are tanks that follow rails and have “In out turrets”, that come out every 3 seconds and shot 4 individual bullets that go straight to the player with a high cadence. The player is not killed by collision with them, as they are not in the air. They are killed with 10 hits and give 740 points.
 
 ![](https://i.gyazo.com/ff39daaea5e057906401bc5edb997550.png)  
-Silver Heavy Shooters: They are like heavy shooters but with a different colour and shoot non destructible bullets
+Silver Heavy Shooters: They are like heavy shooters but with a different colour and shoot non destructible bullets. They give 480 points.
 
 ![](https://i.gyazo.com/a70f25ff68b0948bf3a93bbeda29622c.png)  
-Diamond plane (28): They are diamond shaped planes that drop a bonus when killed. They throw two rows of bullets towards the player from each wing. They die with 50 bullets.
+Diamond plane (28): They are diamond shaped planes that drop a bonus when killed. They throw two rows of bullets towards the player from each wing. They die with 40 bullets and give 480 points.
 
 ![](https://i.gyazo.com/7e834478ee75a77379f81ea03ec3b4eb.png)  
-Destroyable shot tanks: They act like tanks and have the same life but shoot bullets that can be destroyed. The player is not killed by collision with them, as they are not in the air. 
+Destroyable shot tanks: They act like tanks and have the same life but shoot bullets that can be destroyed. The player is not killed by collision with them, as they are not in the air. They give 180 points.
 
 ![](https://i.gyazo.com/e924f3450147eb5887cee6cfed6da018.png)  
-Boss 5: It is a big tank which has 3 parts at first that shoot individually. The side wings have two “In-out turrets” each one. Each turret performs a double shot every time they come out, and the come out every second. You can shoot them whether they are in or out. The wings are killed with 60 shots each one, and once they are killed, each wing is substituted by an “in out turret” that shoots triple arc shaped bursts every 2 seconds. They are destroyed only when the whole boss is destroyed. The central part is the core of the boss, once it is destroyed, the boss fight ends. It consists of a central turret that shots single bullets every second and 2 in and out turrets in the side that shoot individual bullets every time they come out, and they come out every 2 seconds. It takes 300 hits to destroy the core. Aside from this, the boss spawns two individual enemies that move by themselves and shoot circular bursts every two seconds. They are killed with 60 hits. No boss kills the player upon contact.
+Boss 5: It is a big tank which has 3 parts at first that shoot individually. The side wings have two “In-out turrets” each one. Each turret performs a double shot every time they come out, and the come out every second. You can shoot them whether they are in or out. The wings are killed with 60 shots each one, and once they are killed they give 540 points, each wing is substituted by an “In-out turret” that shoots triple arc shaped bursts every 2 seconds. They are destroyed only when the whole boss is destroyed. The central part is the core of the boss, once it is destroyed, the boss fight ends. It consists of a central turret that shots single bullets every second and 2 in and out turrets in the side that shoot individual bullets every time they come out, and they come out every 2 seconds. It takes 300 hits to destroy the core, and it gives 39880 points. Aside from this, the boss spawns two individual enemies that move by themselves and shoot circular bursts every two seconds. They are killed with 60 hits and give 2060 points. No boss kills the player upon contact.
