@@ -121,9 +121,9 @@ It starts in a military base (music changes), but quickly it becomes what seems 
 **Boss 3**: It consists in a giant ship with several turrets. The 8 turrets from the front of the ship are turrets that go in and out and shoot double bullets every time they come out they go in and out every second. You can’t shoot them when they are in. They die with 15 bullets and give 500 points. Behind those turrets, in the middle of the ship, there is one big turret that shoots “V” shaped rows of big bullets, and behind this one, in the left and right of the ship there are turrets that go in and out and shoot circular bursts of not much bullets every 2 seconds. This turrets can’t be shot, and are only destroyed when the whole ship is destroyed. The “big middle turret that shoots V shaped rows of big bullets every 2 seconds” is the core of the boss. When all the “in and out double shooting turrets” are destroyed, or the “big middle turret that shoots V shaped rows of big bullets” takes 300 hits, the boss enters in the second phase, in which 5 cannons form half circle and shot bursts of bullets every 2 seconds. Each cannon can be destroyed individually with 30 hits and give 2000. It will take 100 more hits to the “big middle turret that shoots V shaped rows of big bullets” of the boss in order to take it down. When the boss is down will give 30000 points. While fighting the boss, “light shooters” and “ship tanks” will also appear. No boss kills the player upon contact.
 
 ###Repeated enemies
-**Tanks**
-**Ship Tanks**
-**Light shooter**
+**Tanks**, 
+**Ship Tanks**, 
+**Light shooter**, 
 **Bonus plane**
 
 ##Stage 4
@@ -162,7 +162,7 @@ It starts in the desert (the music changes). Then it becomes a forest sometimes 
 **Boss 4**: This boss consists of multiple turrets. There are some moving turrets at left and right that go in and out and shoot every 2 seconds rows of 3 bullets towards the player (130 bullets to kill each of them and they give 1780 points) and a big structure that moves up and down with: 2 frontal turrets that shot double rows of destructible projectiles every 2 seconds(they can’t be killed), center left and right turrets that shot 4 single shots in cross or X shape every 2 seconds(20 bullets to kill them and each one gives 3500 points). Behind those, there are 2 more turrets that shot 3 single shots in arc shape towards the player every 2 seconds (they can’t be shot). In the middle of the  structure there is a shooting point. It takes 150 bullets to destroy it. Once you destroy it, a turret comes out and shoot multiple arc shaped bursts of bullets that can be shot down, left or right. The ones that are thrown down are slightly different and harder to doge. It takes 150 more bullets to kill that big turret, but once destroyed, all the turrets that haven’t been killed before are destroyed and the boss fight ends. Killing the core earns the player 30000 points. No boss kills the player upon contact.
 
 ###Repeated enemies
-**Bonus plane**
+**Bonus plane**, 
 **Mines**
 
 ##Stage5
@@ -197,8 +197,8 @@ Is a military base with some water zones (the music changes).
 **Boss 5**: It is a big tank which has 3 parts at first that shoot individually. The side wings have two “In-out turrets” each one. Each turret performs a double shot every time they come out, and the come out every second. You can shoot them whether they are in or out. The wings are killed with 60 shots each one, and once they are killed they give 540 points, each wing is substituted by an “In-out turret” that shoots triple arc shaped bursts every 2 seconds. They are destroyed only when the whole boss is destroyed. The central part is the core of the boss, once it is destroyed, the boss fight ends. It consists of a central turret that shots single bullets every second and 2 in and out turrets in the side that shoot individual bullets every time they come out, and they come out every 2 seconds. It takes 300 hits to destroy the core, and it gives 39880 points. Aside from this, the boss spawns two individual enemies that move by themselves and shoot circular bursts every two seconds. They are killed with 60 hits and give 2060 points. No boss kills the player upon contact.
 
 ###Repeated enemies
-**Bonus plane**
-**V tank**
+**Bonus plane**, 
+**V tank**, 
 **Long megatank**
 
 ##Stage 6
@@ -225,6 +225,10 @@ This level starts in what seems to be a flying aircraft carrier which is destroy
 
 **Boss 6**: The boss consists of two moving engines that have two heads each one (the 4 heads are the same). The boss always shots single shots towards the player from each head. Each head dies with 100 hits and gives 2500 points. The boss fight ends when the 4 heads are destroyed. 
 
+###Repeated enemies
+**Heavy turret**
+
+
 ##Stage 7
 
 ###Physical layeout
@@ -232,19 +236,19 @@ The level starts in the space in the middle of nowhere. Then the player flies ab
 
 ###Enemies
 
-![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(6).png)  
+![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(5).png)  
 
 **4 way propelled planes**: They are more or less as big “medium shooters” and shoot 4 individual shots towards the player every two seconds from their “in-out turrets”. They die with 40 hits and gives 2000 points.
 
-![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(5).png)
+![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(4).png)
 
 **Light shooters kamikazes (modified)**: They cross the screen in a straight line and shoot the player once before disappearing and have the same sprite as light shooters kamikazes. They die with one hit and give 130 points.
 
-![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(4).png)
+![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(3).png)
 
 **Spider turrets**:  They are “In-out turrets” that follow a segment going just in both directions of the same axis. They are in while moving and go out and shoot a single bullet. They die with 4 bullets and give 250.
 
-![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(3).png)
+![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(2).png)
 
 **Boss 7**: Is a giant ship that has 2 “In-out turrets” in the left and another 2 in the right. They shoot every time they go out, and they go out every 2 seconds and shoot bursts of 3 bullets with no specific shape. The turrets with 100 hits each one. The boss has two “segments” below as it can be seen in the image, and spawns “spider turrets”. There is a central turret that shots curved rows of bullets. This is the core of the boss and dies with 200 hits. If the core is destroyed the boss fight ends, and the player is given 55000 points.
 
@@ -255,7 +259,7 @@ The level starts in space, then changes to the enemy base, which is like a mecha
 
 ###Enemies
 
-![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(2).png)
+![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(1).png)
 
 **Hard Light Shooters**: They shoot 1 bullet every second, and disappear after having been 5 seconds in the screen. They die with one hit and give 150 points.
 
