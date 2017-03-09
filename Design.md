@@ -240,15 +240,13 @@ The level starts in the space in the middle of nowhere. Then the player flies ab
 
 **4 way propelled planes**: They are more or less as big “medium shooters” and shoot 4 individual shots towards the player every two seconds from their “in-out turrets”. They die with 40 hits and gives 2000 points.
 
-![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(4).png)
-
 **Light shooters kamikazes (modified)**: They cross the screen in a straight line and shoot the player once before disappearing and have the same sprite as light shooters kamikazes. They die with one hit and give 130 points.
 
-![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(3).png)
+![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(4).png)
 
 **Spider turrets**:  They are “In-out turrets” that follow a segment going just in both directions of the same axis. They are in while moving and go out and shoot a single bullet. They die with 4 bullets and give 250.
 
-![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(2).png)
+![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(3).png)
 
 **Boss 7**: Is a giant ship that has 2 “In-out turrets” in the left and another 2 in the right. They shoot every time they go out, and they go out every 2 seconds and shoot bursts of 3 bullets with no specific shape. The turrets with 100 hits each one. The boss has two “segments” below as it can be seen in the image, and spawns “spider turrets”. There is a central turret that shots curved rows of bullets. This is the core of the boss and dies with 200 hits. If the core is destroyed the boss fight ends, and the player is given 55000 points.
 
@@ -259,7 +257,7 @@ The level starts in space, then changes to the enemy base, which is like a mecha
 
 ###Enemies
 
-![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(1).png)
+![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(2).png)
 
 **Hard Light Shooters**: They shoot 1 bullet every second, and disappear after having been 5 seconds in the screen. They die with one hit and give 150 points.
 
