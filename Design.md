@@ -10,31 +10,31 @@
 The level starts in an aircraft in the middle of the sea, but quickly turns into a forest, that by the end is a desert.
 
 ###Enemies  
-![](https://i.gyazo.com/1af8e842bf798ab6e533625f3f2f9fcf.png)  
+![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(0).png)  
 **Light shooter**: They appear on the screen, then shoot a bullet and go away. They are killed with one hit and give 130 points.
 
-![](https://i.gyazo.com/18f57ab8cc648cce3737d71ccd146cee.png)  
+![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(1.1).png)  
 **Bonus plane**: It’s an arrow shaped plane which shoots three bullets at once with an arc shape. If the player manages to destroy it, the plane will drop a powerup. They are killed with 17 hits and give 480 points.
 
-![](https://i.gyazo.com/eb3ebb15c065d0c6f09b0d07cf4d4bd3.png)  
+![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(2.1).png)  
 **Tank**: The tanks are in the ground. They move with a defined route in the ground which makes sense with the physical layout. They shoot sporadically and with not much cadence, but won’t stop shooting until they are killed or the player advances in the level. Tanks won’t kill the player upon contact, as they are supposed to be on the ground while the player is flying. You can destroy the tank’s turret with 2 hits and the tank will still move, but you can kill the enemy by shooting it one more time. They give 130 points.
 
-![](https://i.gyazo.com/dcd604869220eea55da0f2bb4dc88fd5.png)  
+![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(3.1).png)  
 **Medium shooters**: They are way bigger than light shooters, and shoot two rows of bullets every few seconds. If the player ignores them, they will disappear and appear from behind. If they are ignored once again they won’t appear anymore. It takes 21 hits to take them down and give 480 points.
  
-![](https://i.gyazo.com/89f6fd12c38b24760721da225fdfefc5.png)  
+![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(4.1).png)  
 **Mega Tanks**: They move just in one direction, and perform circular bursts of bullets every 2 seconds. If the player . ignores them, they will disappear from behind. If the player collides with them, nothing will happen, as they are supposed to be in the ground. They are killed with 30 bullets  and they give 1120 points.
 
-![](https://i.gyazo.com/d2652f5e2a9ccb6f99a47b0ed1c59f19.png)  
+![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(5.1).png?raw=true)  
 **Turrets**: They act like tanks but don’t move at any time. They are killed with 4 bullets and give 180 points.
 
-![](https://i.gyazo.com/73b2bab291541f804c5c37c6ccb7d566.png)  
+![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(6.1).png?raw=true)  
 **Heavy shooters**: They are as big as medium shooters, but deliver a way bigger burst. They shoot double rows of bullets which can be destroyed by the player’s bullets. If the player ignores them, they will remain in the screen until the final boss is killed. They are killed with 30 bullets and give 480 points.
 
-![](https://i.gyazo.com/ccea21369bd122df3e525bd309dc7694.png)  
+![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(7).png)  
 **Mines**: They remain in the middle of the screen, and if they are killed or explode by themselves, they will deliver a circular bullet attack. They are killed with 4 bullets and give 180 points.
 
-![](https://i.gyazo.com/b7b55254485b1fb69709be97db1116ac.png)  
+![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(8).png)  
 **Boss 1**: The First boss battle consists of two enormous tanks that shoot bullets from their left, right, down-left and down-right turrets sporadically.  First, the players encounters one tank, and it moves backward following train tracks until he joins another one like him. Then the camera stops and the player has to face two tanks at the same time. Every few seconds the tanks deliver an attack which consists on a row of bullets that would hit the player one after the other and another row which is perpendicular to the first one and intersects with the first bullet of the first row. They won’t kill the player upon contact as they are in the ground. If the player ignores them, he will pass to the next level eventually after a while. They are killed with 155 hits and give 9660 points each one. No boss kills the player upon contact.
 
 ##Stage 2
@@ -44,32 +44,32 @@ The level starts in what seems to be a military base. Then, the player has to pa
 
 ###Enemies
 
-![](https://i.gyazo.com/a55decdb1fed4846a14ab6f2da3ce750.png)  
+![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(9).png)  
 
 **Light shooters kamikazes**: These enemies are very similar to light shooters, but insted of leaving upon shooting, they will go against the player and he will have to either kill or doge them. They are killed with 1 hit and give 130.
 
-![](https://i.gyazo.com/fd4acbc726917eeac1052510bb0c2b86.png)  
+![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(10).png)  
 
 **Grey tank**: They are the same as the tank of stage 1 but with the color changed. 
 
-![](https://i.gyazo.com/c5185510e3033394bd84981e3b51c230.png)  
+![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(11).png)  
 
 **Trains**: It doesn’t seem to attack you, however you can destroy them and they move like an enemy. They move through train tracks, and have a locomotive and some wagons behind, the number of them varies, with a maximum of 3 and a minimum of 1. Locomotives are killed with 8 hits and give 480 points. When they are killed, the wagons stop moving. Individually with 5 hits and give 580 points.
 
-![](https://i.gyazo.com/90942747059a2816e99a346d826ce36f.png)  
+![](hhttps://github.com/FurryGhoul/prueba/blob/master/unknown%20(12).png)  
 
 **Ships**: They move in one direction and shoot bullets in the same way that tanks. The player is not killed by collision with them, as they are not in the air. They drop a atack bonus when they die. They are killed with 13 hits and give 340 points.
 
-![](https://i.gyazo.com/29ccee5abf1cf92600836ee3ecc364ec.png)  
+![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(13).png)  
 
 **Long megatank**: They shoot rows of big bullets. The tank moves backwards while shooting.. The player is not killed by collision with them, as they are not in the air. They are killed with 120 hits and give 880 points.
 
-![](https://i.gyazo.com/085b90aa17cfa05430b5b0d301718f59.png)  
+![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(14).png)  
 
 **Kamikazes**: Is a light plane, which simply goes straight to the player and kills him upon contact. If the player ignores them, they disappear from behind. They are killed with 1 hit and give 130 points.
 
-![](https://i.gyazo.com/c75a006000a07a5c0e6d19b69688d8b7.png)
-![](https://i.gyazo.com/5767fdfa0754592150a631c414831204.png)  
+![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(15).png)
+![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(16).png)  
 
 **Boss 2**: First, he shoots a row of bullets while you still can’t see the enemy.  In a first phase, he shoots spread bullets in a wide line that comes from the middle, then shoots two single shoots that come from the sides. At the same time he spawns kamikazes. You can destroy the side wings, and the attack that previously was double will be only done by one of the wings, as the other one is destroyed. He will still do the attack from the centre. The centre canon can be also destroyed, and he will not be able to shoot the line of spread bullets, but still will shoot from the wings if the player hasn’t destroyed them previously. When all three parts have been destroyed, the boss will stop spawning kamikazes eventually and will do a multiple circular bullet attack that will fill the screen with a bullet hell or shoot 4 rows of bullets that will curve and be parallel to the top and the bottom of the screen. Mines Wings and the central turret are destroyed with 30 hits. Wings give 730 points each one and the central turret 1100 points. The ship itself dies with 420 shots, and gives 29000 points. No boss kills the player upon contact.
 
@@ -171,27 +171,27 @@ Is a military base with some water zones (the music changes).
 
 ![](https://i.gyazo.com/f967885cd910cc4c62d066704735acf5.png)  
 
-Orange light shooters: They are like light shooters but with a different colour. Is different than the light shooter in the sense that stays more time near the player so shoots more than one bullet, but as the light shooter is killed with one hit and leaves if the player ignores it. It gives 130 points.
+**Orange light shooters**: They are like light shooters but with a different colour. Is different than the light shooter in the sense that stays more time near the player so shoots more than one bullet, but as the light shooter is killed with one hit and leaves if the player ignores it. It gives 130 points.
 
 ![](https://i.gyazo.com/5400477dd14e9638aca6f463420e2fcc.png)  
 
-Train Tank: They are tanks that follow rails and have “In out turrets”, that come out every 3 seconds and shot 4 individual bullets that go straight to the player with a high cadence. The player is not killed by collision with them, as they are not in the air. They are killed with 10 hits and give 740 points.
+**Train Tank**: They are tanks that follow rails and have “In out turrets”, that come out every 3 seconds and shot 4 individual bullets that go straight to the player with a high cadence. The player is not killed by collision with them, as they are not in the air. They are killed with 10 hits and give 740 points.
 
 ![](https://i.gyazo.com/ff39daaea5e057906401bc5edb997550.png)  
 
-Silver Heavy Shooters: They are like heavy shooters but with a different colour and shoot non destructible bullets. They give 480 points.
+**Silver Heavy Shooters**: They are like heavy shooters but with a different colour and shoot non destructible bullets. They give 480 points.
 
 ![](https://i.gyazo.com/a70f25ff68b0948bf3a93bbeda29622c.png)  
 
-Diamond plane (28): They are diamond shaped planes that drop a bonus when killed. They throw two rows of bullets towards the player from each wing. They die with 40 bullets and give 480 points.
+**Diamond plane**: They are diamond shaped planes that drop a bonus when killed. They throw two rows of bullets towards the player from each wing. They die with 40 bullets and give 480 points.
 
 ![](https://i.gyazo.com/7e834478ee75a77379f81ea03ec3b4eb.png)  
 
-Destroyable shot tanks: They act like tanks and have the same life but shoot bullets that can be destroyed. The player is not killed by collision with them, as they are not in the air. They give 180 points.
+**Destroyable shot tanks**: They act like tanks and have the same life but shoot bullets that can be destroyed. The player is not killed by collision with them, as they are not in the air. They give 180 points.
 
 ![](https://i.gyazo.com/e924f3450147eb5887cee6cfed6da018.png)  
 
-Boss 5: It is a big tank which has 3 parts at first that shoot individually. The side wings have two “In-out turrets” each one. Each turret performs a double shot every time they come out, and the come out every second. You can shoot them whether they are in or out. The wings are killed with 60 shots each one, and once they are killed they give 540 points, each wing is substituted by an “In-out turret” that shoots triple arc shaped bursts every 2 seconds. They are destroyed only when the whole boss is destroyed. The central part is the core of the boss, once it is destroyed, the boss fight ends. It consists of a central turret that shots single bullets every second and 2 in and out turrets in the side that shoot individual bullets every time they come out, and they come out every 2 seconds. It takes 300 hits to destroy the core, and it gives 39880 points. Aside from this, the boss spawns two individual enemies that move by themselves and shoot circular bursts every two seconds. They are killed with 60 hits and give 2060 points. No boss kills the player upon contact.
+**Boss 5**: It is a big tank which has 3 parts at first that shoot individually. The side wings have two “In-out turrets” each one. Each turret performs a double shot every time they come out, and the come out every second. You can shoot them whether they are in or out. The wings are killed with 60 shots each one, and once they are killed they give 540 points, each wing is substituted by an “In-out turret” that shoots triple arc shaped bursts every 2 seconds. They are destroyed only when the whole boss is destroyed. The central part is the core of the boss, once it is destroyed, the boss fight ends. It consists of a central turret that shots single bullets every second and 2 in and out turrets in the side that shoot individual bullets every time they come out, and they come out every 2 seconds. It takes 300 hits to destroy the core, and it gives 39880 points. Aside from this, the boss spawns two individual enemies that move by themselves and shoot circular bursts every two seconds. They are killed with 60 hits and give 2060 points. No boss kills the player upon contact.
 
 ##Stage 6
 
@@ -203,18 +203,19 @@ This level starts in what seems to be a flying aircraft carrier which is destroy
 
 ![](putlink)
 
-Asteroid: It crosses the screen in a straight line, and kills the player upon contact. They die with 3 hits. When you destroy it you gain 400 points.
+**Asteroid**: It crosses the screen in a straight line, and kills the player upon contact. They die with 3 hits. When you destroy it you gain 400 points.
 
 ![](putlink)
 
-Light Shooter Lateral: They act like light shooter kamikazes but are way faster. They die with 1 hit and give 200 points. 
-
-![](putlink)
-Heavy Orange Airship: It is a giant aircraft that appears from the bottom of the screen. In its first attack it drops 6 “mines”, and after it shots two curved rows of bullets. It dies with 140 hits and gives 4000 points.
+**Light Shooter Lateral**: They act like light shooter kamikazes but are way faster. They die with 1 hit and give 200 points. 
 
 ![](putlink)
 
-Boss 6: The boss consists of two moving engines that have two heads each one (the 4 heads are the same). The boss always shots single shots towards the player from each head. Each head dies with 100 hits and gives 2500 points. The boss fight ends when the 4 heads are destroyed. 
+**Heavy Orange Airship**: It is a giant aircraft that appears from the bottom of the screen. In its first attack it drops 6 “mines”, and after it shots two curved rows of bullets. It dies with 140 hits and gives 4000 points.
+
+![](putlink)
+
+**Boss 6**: The boss consists of two moving engines that have two heads each one (the 4 heads are the same). The boss always shots single shots towards the player from each head. Each head dies with 100 hits and gives 2500 points. The boss fight ends when the 4 heads are destroyed. 
 
 ##Stage 7
 
@@ -225,19 +226,19 @@ The level starts in the space in the middle of nowhere. Then the player flies ab
 
 ![](putlink)
 
-4 way propelled planes: They are more or less as big “medium shooters” and shoot 4 individual shots towards the player every two seconds from their “in-out turrets”. They die with 40 hits and gives 2000 points.
+**4 way propelled planes**: They are more or less as big “medium shooters” and shoot 4 individual shots towards the player every two seconds from their “in-out turrets”. They die with 40 hits and gives 2000 points.
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(5).png)
 
-Light shooters kamikazes (modified): They cross the screen in a straight line and shoot the player once before disappearing and have the same sprite as light shooters kamikazes. They die with one hit and give 130 points.
+**Light shooters kamikazes (modified)**: They cross the screen in a straight line and shoot the player once before disappearing and have the same sprite as light shooters kamikazes. They die with one hit and give 130 points.
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(4).png)
 
-Spider turrets:  They are “In-out turrets” that follow a segment going just in both directions of the same axis. They are in while moving and go out and shoot a single bullet. They die with 4 bullets and give 250.
+**Spider turrets**:  They are “In-out turrets” that follow a segment going just in both directions of the same axis. They are in while moving and go out and shoot a single bullet. They die with 4 bullets and give 250.
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(3).png)
 
-Boss 7: Is a giant ship that has 2 “In-out turrets” in the left and another 2 in the right. They shoot every time they go out, and they go out every 2 seconds and shoot bursts of 3 bullets with no specific shape. The turrets with 100 hits each one. The boss has two “segments” below as it can be seen in the image, and spawns “spider turrets”. There is a central turret that shots curved rows of bullets. This is the core of the boss and dies with 200 hits. If the core is destroyed the boss fight ends, and the player is given 55000 points.
+**Boss 7**: Is a giant ship that has 2 “In-out turrets” in the left and another 2 in the right. They shoot every time they go out, and they go out every 2 seconds and shoot bursts of 3 bullets with no specific shape. The turrets with 100 hits each one. The boss has two “segments” below as it can be seen in the image, and spawns “spider turrets”. There is a central turret that shots curved rows of bullets. This is the core of the boss and dies with 200 hits. If the core is destroyed the boss fight ends, and the player is given 55000 points.
 
 ##Stage 8
 
@@ -248,11 +249,11 @@ The level starts in space, then changes to the enemy base, which is like a mecha
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(2).png)
 
-Hard Light Shooters: They shoot 1 bullet every second, and disappear after having been 5 seconds in the screen. They die with one hit and give 150 points.
+**Hard Light Shooters**: They shoot 1 bullet every second, and disappear after having been 5 seconds in the screen. They die with one hit and give 150 points.
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(1).png)
 
-Large Canon: They shoot rows of bullets every 3 seconds, and can only rotate 90 degrees. They die with 25 hits and give 2500 points. (Reredactado)
+**Large Canon**: They shoot rows of bullets every 3 seconds, and can only rotate 90 degrees. They die with 25 hits and give 2500 points. (Reredactado)
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/unknown.png)
 
