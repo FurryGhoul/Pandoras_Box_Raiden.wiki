@@ -188,3 +188,23 @@ Spider turrets:  They are “In-out turrets” that follow a segment going just 
 
 ![](putlink)
 Boss 7: Is a giant ship that has 2 “In-out turrets” in the left and another 2 in the right. They shoot every time they go out, and they go out every 2 seconds and shoot bursts of 3 bullets with no specific shape. The turrets with 100 hits each one. The boss has two “segments” below as it can be seen in the image, and spawns “spider turrets”. There is a central turret that shots curved rows of bullets. This is the core of the boss and dies with 200 hits. If the core is destroyed the boss fight ends, and the player is given 55000 points.
+
+##Stage 8
+
+###Physical layout
+The level starts in space, then changes to the enemy base, which is like a mechanical planet. The final boss is part of the machine.
+
+###Enemies
+
+![](putlink)
+Hard Light Shooters: They shoot 1 bullet every second, and disappear after having been 5 seconds in the screen. They die with one hit and give 150 points.
+
+![](putlink)
+Large Canon: They shoot rows of bullets every 3 seconds, and can only rotate 90 degrees. They die with 25 hits and give 2500 points. (Reredactado)
+
+![](putlink)
+*Boss 8*: The boss consists of various parts, as it can be seen in the picture. First, the player encounters the “part 1” which goes back and shoots circular bursts of bullets while the part 2 assembles to the part 1. Then the Boss reaches all the other parts and assembles with the rest of it. Each part has different attack patterns, gives different amount of points and takes different amount of hits to take them down, so I’ll allow myself to explain it one by one.
+Part 4: It is an “In-out turret” that shoot arc shaped bursts of 3 bullets every 2 seconds. They die with 40 hits and give 250 points
+Part 3: This part just spawns another “Part 2” whenever this one is destroyed. It dies with 55 hits and gives 2500 points. When this part is destroyed, it stops spawning “Part 2”, and when both are destroyed, part 1 starts moving.
+Part 2: Part two consists of two pieces that are the same, but when one is destroyed, the previous one substitutes it and “Part 3” spawns another one. Both parts 2 shoot a single bullet directed to the player every second(counting that we have 2 Part 2, there is a total of 4 bullets/second). Every piece dies with 50 hits and gives 400 points. 
+Part 1: This is the core of the boss. In its first phase he shoots double bullets in cross and X shape once, then after a second throws V shaped rows of bullets, and then starts the cycle again. This part can be destroyed without destroying parts 2 and 3, and will only do the first phase. However, if parts 2 and 3 are destroyed first, the core will start moving and shooting spiral shaped rows of bullets (partially impossible to doge). Part 1 dies with 675 hits, and gives no points to the player.
