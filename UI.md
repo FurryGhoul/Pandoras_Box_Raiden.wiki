@@ -36,7 +36,7 @@ During the level different objects will appear and start floating around the scr
 * Missiles: They are squares with a letter inside that alternates between a yellow M (Normal missiles), that shoots powerful missiles that go straight up, and a green H (Homing missiles), that shoots less powerful missiles that chase the enemy ships before blowing them up. Collecting this objects will change your missiles to the new ones and increase the number of them that appear when you shoot.
 * Bombs: Adds a bomb to the player who picks it.
 * Medals: Gives the player extra points.
-* Collectibles: Gives you 3000 points.
+* Collectibles: Gives you 3000 points. We can see one of them in the left picture below at the top-left of the blue fighter.
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/0025.png)
 ![](https://github.com/FurryGhoul/prueba/blob/master/0022.png)
