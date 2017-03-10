@@ -328,7 +328,7 @@ This objects increase the atack of the player when the player collides with them
 
 **Level 3**: The level two is duplicated, so the ship throws **2** rows of **5** lasers/shot.
 
-**Level 4**: Adds a row of **3** lasers/shot in the middle of the two previous ones
+**Level 4**: Adds a row of **3** lasers/shot in the middle of the two previous ones.
 
 **Level 5**: The added row of **3** lasers/shot becomes **5** lasers/shot.
 
@@ -354,6 +354,8 @@ This objects increase the atack of the player when the player collides with them
 **Level 2**: **4** missiles thet follow the enemy faster.
 
 **Level 3**: **4** bigger missiles that follow the player.
+
+(If there are no enemies to follow, the misiles go out in a straight line forming an arc)
 
 
 ##Controlls
