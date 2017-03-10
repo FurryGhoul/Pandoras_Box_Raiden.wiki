@@ -6,7 +6,7 @@ The version which is accepted by most of the other webpages that contain raiden 
 
 ##Graph of the plotline
 
-![](https://github.com/FurryGhoul/prueba/blob/master/plotline.png)
+![](https://github.com/FurryGhoul/prueba/blob/master/Sin%20t%C3%ADtulo-1.png)
 
 
 #Analysis of each level
