@@ -76,7 +76,7 @@ There are several types of different Shoot ‘em ups, distinguished by their des
 
     <img src="https://github.com/FurryGhoul/prueba/blob/master/Space_Harrier_Gameplay.png" width="260">
 <img src="https://github.com/FurryGhoul/prueba/blob/master/Panzer_Dragoon.jpg" width="250">
-<img src="https://github.com/FurryGhoul/prueba/blob/master/N64starfox2.jpg" width="250">
+<img src="https://github.com/FurryGhoul/prueba/blob/master/N64starfox2.jpg" width="260">
 
 * **Tube shooters:** They are fixed shooters where the player and enemies’ axis has been bend into the shape of a tube, which gives a 2D sensation. _Torus Trooper_ (2004) is an example of this type.
 
