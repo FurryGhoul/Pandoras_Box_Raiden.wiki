@@ -1,5 +1,8 @@
 #Narrative Structure
 
+There is no obvious narrative structure. The only thing that the player knows is that from the level 6 on, the player leaves the earth to fly to the space, where he keeps fighting the same enemies from earth. A possibility for the plot is that the earth has been invaded by aliens and humans try to deffend themselves and destroy the alien race, but the plot is totally open to interpretation. 
+
+The "official" version accepted by most of the other webpages that contain raiden information is the following one: "In the year 2090, Earth has suddenly become the target of deranged aliens known as the Cranassians. Following the invasion, the World Alliance Military builds a new cutting-edge weapon, the Raiden Supersonic Attack Fighter. Based on a captured alien craft, it is humanity's only hope for survival." (http://www.deadgoodcomics.co.uk/raiden-arcade/)
 
 
 #Analysis of each level
@@ -165,7 +168,7 @@ It starts in the desert (the music changes). Then it becomes a forest sometimes 
 **Bonus plane**, 
 **Mines**
 
-##Stage5
+##Stage 5
 ###Physical layout
 
 Is a military base with some water zones (the music changes).
