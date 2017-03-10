@@ -48,7 +48,7 @@ The PlayStation version was called The Raiden Project and included both the firs
     The version _Raiden IV: Overkill_ included 2 new missions, 3 fighters,  the Overkill mode and a Replay and Gallery mode. The game didn’t have much of a success because of an abusive use of paid downloadable content and because the game only had half the levels it claimed, as the other half just repeated the first one.
 
     ![](https://github.com/FurryGhoul/prueba/blob/master/Raiden4x360_art.jpg)
-![](https://github.com/FurryGhoul/prueba/blob/master/yqznoaflrpaafavib9y5.jpg)
+<img src="https://github.com/FurryGhoul/prueba/blob/master/yqznoaflrpaafavib9y5.jpg" height="325">
 
 * _Raiden V_ (2016): This recent sequel of the arcade game adapted only for XBox One, was developed and distributed by MOSS. It was a success but according to the fans, the lack of a cooperative mode was a huge disappointment, as it was one of the distinctive features that the game had since the very beginning and it was a very attractive factor.
 
@@ -74,19 +74,20 @@ There are several types of different Shoot ‘em ups, distinguished by their des
 
 * **Rail shooters:** The player is limited to move around the screen while the game follows a specific route. These game often use an “into the screen” perspective, which means that the camera is placed right behind the player and moves “into the screen”. Some example of this type are _Space Harrier_ (1985), _Panzer Dragon_ (1995) and _Star Fox 64_ (1997).
 
-   ![](https://github.com/FurryGhoul/prueba/blob/master/Space_Harrier_Gameplay.png)
-![](https://github.com/FurryGhoul/prueba/blob/master/Panzer_Dragoon.jpg)
-![](https://github.com/FurryGhoul/prueba/blob/master/N64starfox2.jpg)
+    <img src="https://github.com/FurryGhoul/prueba/blob/master/Space_Harrier_Gameplay.png" width="250">
+<img src="https://github.com/FurryGhoul/prueba/blob/master/Panzer_Dragoon.jpg" width="250">
+<img src="https://github.com/FurryGhoul/prueba/blob/master/N64starfox2.jpg" width="250">
 
 * **Tube shooters:** They are fixed shooters where the player and enemies’ axis has been bend into the shape of a tube, which gives a 2D sensation. _Torus Trooper_ (2004) is an example of this type.
 
-    ![](https://github.com/FurryGhoul/prueba/blob/master/torus-trooper-13.jpg)
+    <img src="https://github.com/FurryGhoul/prueba/blob/master/torus-trooper-13.jpg" width="300">
 
 * Scrolling shooters:
  - Vertical: The game is seen from above and the player goes up the screen. Raiden is an example of this type.
 
  - Horizontal: The game is seen from the side, and the player moves horizontally. _R-Type_ (1987) was a famous game of this kind.
-    ![](https://github.com/FurryGhoul/prueba/blob/master/R-Type.jpg)
+
+    <img src="https://github.com/FurryGhoul/prueba/blob/master/R-Type.jpg" width="300">
 
  - Isometric: Very few games such as Sega’s Zaxxon (1982) used an isometric point of view.
 
