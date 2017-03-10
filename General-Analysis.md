@@ -74,7 +74,7 @@ There are several types of different Shoot ‘em ups, distinguished by their des
 
 * **Rail shooters:** The player is limited to move around the screen while the game follows a specific route. These game often use an “into the screen” perspective, which means that the camera is placed right behind the player and moves “into the screen”. Some example of this type are _Space Harrier_ (1985), _Panzer Dragon_ (1995) and _Star Fox 64_ (1997).
 
-    <img src="https://github.com/FurryGhoul/prueba/blob/master/Space_Harrier_Gameplay.png" height="308">
+    <img src="https://github.com/FurryGhoul/prueba/blob/master/Space_Harrier_Gameplay.png" width="260">
 <img src="https://github.com/FurryGhoul/prueba/blob/master/Panzer_Dragoon.jpg" width="250">
 <img src="https://github.com/FurryGhoul/prueba/blob/master/N64starfox2.jpg" width="250">
 
