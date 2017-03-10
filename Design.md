@@ -96,8 +96,8 @@ It starts in a military base (music changes), but quickly it becomes what seems 
 **V Tanks**: They are in the ground so won’t kill the player upon contact. They shoot V shaped rows of bullets every two seconds. They only move in one axis. They die with 6 hits and give 600 points.
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(19).png)
-![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(20).png)  
-![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(21).png)  
+![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(20).png) 
+![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(21).png)
 
 **In-Out turrets**: They come out from a sort of hole and shoot one bullet and then go in again. After a second they go out and shoot and so on.Player can shoot them whether they are in or out. The time between going in and out is 2 seconds. They are in the ground so won’t kill the enemy upon contact. They die with 16 hits and give 300 points.
 
@@ -115,8 +115,8 @@ It starts in a military base (music changes), but quickly it becomes what seems 
 
 **Medium ship**: They are rectangular shaped ships with a turret in the middle that goes in and out. The turret shoots 8 individual bullets that go towards the player with a very fast cadence every time they go out. Then goes in again and repeats. The time between going in and out is 2 seconds. It only moves vertically. The player is not killed by collision with them, as they are not in the air. They die with 45 hits and give 600 points.
 
-![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(26).png)  
-![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(27).png)  
+![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(26).png)
+![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(27).png)
  
 **Boss 3**: It consists in a giant ship with several turrets. The 8 turrets from the front of the ship are turrets that go in and out and shoot double bullets every time they come out they go in and out every second. You can’t shoot them when they are in. They die with 15 bullets and give 500 points. Behind those turrets, in the middle of the ship, there is one big turret that shoots “V” shaped rows of big bullets, and behind this one, in the left and right of the ship there are turrets that go in and out and shoot circular bursts of not much bullets every 2 seconds. This turrets can’t be shot, and are only destroyed when the whole ship is destroyed. The “big middle turret that shoots V shaped rows of big bullets every 2 seconds” is the core of the boss. When all the “in and out double shooting turrets” are destroyed, or the “big middle turret that shoots V shaped rows of big bullets” takes 300 hits, the boss enters in the second phase, in which 5 cannons form half circle and shot bursts of bullets every 2 seconds. Each cannon can be destroyed individually with 30 hits and give 2000. It will take 100 more hits to the “big middle turret that shoots V shaped rows of big bullets” of the boss in order to take it down. When the boss is down will give 30000 points. While fighting the boss, “light shooters” and “ship tanks” will also appear. No boss kills the player upon contact.
 
