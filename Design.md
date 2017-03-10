@@ -294,7 +294,7 @@ Those are objects which increase the puntuation of the player when the player co
 ![](https://github.com/FurryGhoul/prueba/blob/master/medall.png)
 **Medalls**: Gives 500 points.
 
-![](https://github.com/FurryGhoul/prueba/blob/master/Ninja_and_dragon.png)
+![](https://github.com/FurryGhoul/prueba/blob/master/Its_a_dragon.png)
 **Dragon**: Gives 3000 points.
 
 
