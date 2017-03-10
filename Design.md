@@ -2,7 +2,11 @@
 
 There is no obvious narrative structure. The player knows that from level 6 on, he leaves the Earth and flies to the space, where he keeps fighting the same enemies from Earth. A possibility for the plot is that the Earth has been invaded by aliens, and humans try to deffend themselves by destroying the alien race, but the plot is open to interpretation. 
 
-The version which is accepted by most of the other webpages that contain raiden information is the following one: "In the year 2090, Earth has suddenly become the target of deranged aliens known as the Cranassians. Following the invasion, the World Alliance Military builds a new cutting-edge weapon, the Raiden Supersonic Attack Fighter. Based on a captured alien craft, it is humanity's only hope for survival." (http://www.deadgoodcomics.co.uk/raiden-arcade/)
+The version which is accepted by most of the other webpages that contain raiden information is the following one: "In the year 2090, Earth has suddenly become the target of deranged aliens known as the Cranassians. Following the invasion, the World Alliance Military builds a new cutting-edge weapon, the Raiden Supersonic Attack Fighter. Based on a captured alien craft, it is humanity's only hope for survival." (http://www.deadgoodcomics.co.uk/raiden-arcade/).
+
+##Graph of the plotline
+
+![](https://github.com/FurryGhoul/prueba/blob/master/plotline.png)
 
 
 #Analysis of each level
