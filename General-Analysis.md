@@ -16,3 +16,9 @@ On 2002, PlayStation adapted the game for their consoles but it was only availab
 More recently, the game has been adapted for Microsoft Windows and mobile phone.
 
 Due to the success of the original title, the game had several sequels which launched for many different machines:
+
+*Raiden II (1993): In the second part of this saga, the plot continues with the ending of the first Raiden. After the World Alliance Military beats the invasors, the remaining aliens group up to strike again and so, the Raiden spaceship is given a new plasma gun, which auto-locks onto enemies and deals moderate damage.
+    This game was developed by Seibu Kaihatsu and Kinesoft (port for Windows), and was published for Arcade machines by Seibu Kaihatsu and Fabtek, and later for Windows 98 and PlayStation by some others publishers.
+The PlayStation version was called The Raiden Project and included both the first and the second games.
+![](https://github.com/FurryGhoul/prueba/blob/master/RaidenII_arcadeflyer.png)
+
