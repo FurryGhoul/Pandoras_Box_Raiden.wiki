@@ -303,8 +303,23 @@ Those are objects which increase the puntuation of the player when the player co
 
 This objects increase the atack of the player when the player collides with them. They are divided into two categoryes, and each one has two different powerups. If the same powerup is picked up by the player twice, it will level up, increasing the player's attack power.
 
-**Multiple shot**:
+**Multiple shot**: 
 
+Level 1: Is the basic shot. It consists of two sprites of the same bullet, but counts as one bullet.
+
+Level 2: Shoots two basic shots that go to the same direction
+
+Level 3: Shoots **3** shots in an arc shape.
+
+Level 4: It increases the damage of each projectile. It is graphically represented by adding one sprite of bullet to the groups of 2.
+
+Level 5: The bullets go back to being 2 sprites of bullet, but shots **5** shots with an arc shape.
+
+Level 6: The damage of the bullets is increased again like in level 4.
+
+Level 7: The damage of the bullets is increased yet again, represented by 4 sprites of bullets per shot. The arc in which bullets are shot becomes wider.
+
+Level 8: It shoots **7** shots with an arc shape, which hit almos everything that is on the screen.
 
 **Laser shot**:
 
