@@ -295,7 +295,7 @@ Those are objects which increase the puntuation of the player when the player co
 **Medalls**: Gives 500 points.
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/Ninja_and_dragon.png)
-**Dog**: Gives 3000 points.
+**Dragon**: Gives 3000 points.
 
 
 ###Powerups
@@ -328,32 +328,32 @@ Level 2: Shots **5** lasers/ shot each.
 
 Level 3: The level two is duplicated, so the ship throws **2** rows of **5** lasers/shot.
 
-Level 4: Adds a row of 3 lasers/shot in the middle of the two previous ones
+Level 4: Adds a row of **3** lasers/shot in the middle of the two previous ones
 
-Level 5: The added row of 3 lasers/shot becomes 5 lasers/shot.
+Level 5: The added row of **3** lasers/shot becomes **5** lasers/shot.
 
-Level 6: 2 rows of 2 lasers/shot are added on top of the burst between the side and center rows (one in each side).
+Level 6: **2** rows of **2** lasers/shot are added on top of the burst between the side and center rows (one in each side).
 
-Level 7: 4 rows of 5 lasers/shot.
+Level 7: **4** rows of **5** lasers/shot.
 
 Level 8: Shoots a giant beam that deals massive damage.
 
 **Normal Missile**: 
 
-Level 1: 2 missiles in paralel.
+Level 1: **2** missiles in paralel.
 
-Level 2: 3 paralel missiles, 1 first and then 2 that follow the first one. 
+Level 2: **3** paralel missiles, **1** first and then **2** that follow the first one. 
 
-Level 3: 4 parallel missiles, 2 in the front l and 2 behind
+Level 3: **4** parallel missiles, **2** in the front and **2** behind
 
 
 **Heat Missile**:
 
-Level 1: 2 missiles that follow the enemy.
+Level 1: **2** missiles that follow the enemy.
 
-Level 2: 4 missiles thet follow the enemy faster.
+Level 2: **4** missiles thet follow the enemy faster.
 
-Level 3: 4 bigger missiles that follow the player.
+Level 3: **4** bigger missiles that follow the player.
 
 
 ##Controlls
