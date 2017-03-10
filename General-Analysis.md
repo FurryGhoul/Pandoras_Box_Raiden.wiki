@@ -34,7 +34,7 @@ The PlayStation version was called The Raiden Project and included both the firs
     The third and last was the Charlie stage and it had the 8 levels from _Raiden II_ and an extra one. The difference was that the path that the levels followed was mixed with new parts and changed the way the levels were played. Also, new enemies, increased frequency of spawn, attack formations and attack patterns were implemented.
 
     <img src="https://github.com/FurryGhoul/prueba/blob/master/raidendx-flyer.jpg" width="250">
-![](https://github.com/FurryGhoul/prueba/blob/master/rddx2.JPG)
+<img src="https://github.com/FurryGhoul/prueba/blob/master/rddx2.JPG" height="325">
 
 * _Raiden III_ (2005): After an 11-year break, the Japanese studio MOSS (created by ex employees of Seibu Kaihatsu) decided to revive the popular franchise by developing a sequel of Raiden with the license of its creators Seibu Kaihatsu. It was published in Japan by Taito, in Europe by 505 Games and in North America by UFO Interactive Games. In 2014, the game was released on Steam. The game was available in Arcade machines, PlayStation, Microsoft Windows and more platforms.
 
