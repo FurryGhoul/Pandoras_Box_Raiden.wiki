@@ -32,21 +32,21 @@ The PlayStation version was called The Raiden Project and included both the firs
 
     The third and last was the Charlie stage and it had the 8 levels from _Raiden II_ and an extra one. The difference was that the path that the levels followed was mixed with new parts and changed the way the levels were played. Also, new enemies, increased frequency of spawn, attack formations and attack patterns were implemented.
 
-![](https://github.com/FurryGhoul/prueba/blob/master/raidendx-flyer.jpg)
+    ![](https://github.com/FurryGhoul/prueba/blob/master/raidendx-flyer.jpg)
 ![](https://github.com/FurryGhoul/prueba/blob/master/rddx2.JPG)
 
 * _Raiden III_ (2005): After an 11-year break, the Japanese studio MOSS (created by ex employees of Seibu Kaihatsu) decided to revive the popular franchise by developing a sequel of Raiden with the license of its creators Seibu Kaihatsu. It was published in Japan by Taito, in Europe by 505 Games and in North America by UFO Interactive Games. In 2014, the game was released on Steam. The game was available in Arcade machines, PlayStation, Microsoft Windows and more platforms.
 
     This new game of the saga included a new 3D scrolling system, that allowed the player to climb, descend and move vertically. Also the blue laser gun was reworked to be a continuous laser beam instead of single laser bullets and the purple plasma gun implemented in Raiden II was replaced by a green proton laser that worked just like the blue laser but bending up to 45 degrees to the direction the spaceship was moving.
 
-![](https://github.com/FurryGhoul/prueba/blob/master/407029-raiden_iii.jpg)
+    ![](https://github.com/FurryGhoul/prueba/blob/master/407029-raiden_iii.jpg)
 ![](https://github.com/FurryGhoul/prueba/blob/master/raiden3-2.jpg)
 
 * _Raiden IV_ (2007): The fifth instalment of the Raiden series was also developed by MOSS and the Arcade version was published by Taito in Japan and by UFO Interactive Games in Europe and North America. The PC version was distributed worldwide by H2 Interactive. The game was also available for XBox 360 and PlayStation 3. The game was very much the same as the other games from the saga.
 
     The version _Raiden IV: Overkill_ included 2 new missions, 3 fighters,  the Overkill mode and a Replay and Gallery mode. The game didn’t have much of a success because of an abusive use of paid downloadable content and because the game only had half the levels it claimed, as the other half just repeated the first one.
 
-![](https://github.com/FurryGhoul/prueba/blob/master/Raiden4x360_art.jpg)
+    ![](https://github.com/FurryGhoul/prueba/blob/master/Raiden4x360_art.jpg)
 ![](https://github.com/FurryGhoul/prueba/blob/master/yqznoaflrpaafavib9y5.jpg)
 
 * _Raiden V_ (2016): This recent sequel of the arcade game adapted only for XBox One, was developed and distributed by MOSS. It was a success but according to the fans, the lack of a cooperative mode was a huge disappointment, as it was one of the distinctive features that the game had since the very beginning and it was a very attractive factor.
@@ -55,6 +55,39 @@ The PlayStation version was called The Raiden Project and included both the firs
 
     The player can choose between 3 different fighters that had variations in their stats: _Azuma_ (Japan), _Spirit of Dragon_ (USA)  and _Moulin Rouge_ (France).
 
-![](https://github.com/FurryGhoul/prueba/blob/master/Raiden5Cover.jpg)
+    ![](https://github.com/FurryGhoul/prueba/blob/master/Raiden5Cover.jpg)
 ![](https://github.com/FurryGhoul/prueba/blob/master/raiden5-v-04-29-16-1.png)
+
+#Genre
+
+Raiden belongs to the shoot ‘em up genre, which is a subgenre of the shooter genre and consists of facing (usually alone) a very large amount of enemies while dodging their attacks. This genre of video games requires the player to have very fast reactions and to memorize the levels and enemy attack patterns.
+The first game of this genre was _Spacewar!_ (1962) but the most famous was _Space Invaders_ (1978). This genre became very popular during the 80’s and early 90’s.
+
+![](https://github.com/FurryGhoul/prueba/blob/master/Spacewar1.png)
+![](https://github.com/FurryGhoul/prueba/blob/master/SpaceInvaders.gif)
+
+##Types
+
+There are several types of different Shoot ‘em ups, distinguished by their design, viewpoint and movement:
+* **Fixed shooters:** The player and the enemies’ movement is restricted to a single axis and the bullets from both teams travel perpendicularly between them. The screen doesn’t move, which means that all the action of each level will happen in the same screen. Space Invaders is an example of this type.
+
+* **Rail shooters:** The player is limited to move around the screen while the game follows a specific route. These game often use an “into the screen” perspective, which means that the camera is placed right behind the player and moves “into the screen”. Some example of this type are _Space Harrier_ (1985), _Panzer Dragon_ (1995) and _Star Fox 64_ (1997).
+
+   ![](https://github.com/FurryGhoul/prueba/blob/master/Space_Harrier_Gameplay.png)
+![](https://github.com/FurryGhoul/prueba/blob/master/Panzer_Dragoon.jpg)
+![](https://github.com/FurryGhoul/prueba/blob/master/N64starfox2.jpg)
+
+* **Tube shooters:** They are fixed shooters where the player and enemies’ axis has been bend into the shape of a tube, which gives a 2D sensation. _Torus Trooper_ (2004) is an example of this type.
+
+    ![](https://github.com/FurryGhoul/prueba/blob/master/torus-trooper-13.jpg)
+
+* Scrolling shooters:
++ Vertical: The game is seen from above and the player goes up the screen. Raiden is an example of this type.
+
++ Horizontal: The game is seen from the side, and the player moves horizontally. _R-Type_ (1987) was a famous game of this kind.
+    ![](https://github.com/FurryGhoul/prueba/blob/master/R-Type.jpg)
+
++ Isometric: Very few games such as Sega’s Zaxxon (1982) used an isometric point of view.
+
+    ![](https://github.com/FurryGhoul/prueba/blob/master/Zaxxon.png)
 
