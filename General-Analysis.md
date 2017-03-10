@@ -31,3 +31,23 @@ The PlayStation version was called The Raiden Project and included both the firs
 ![](https://github.com/FurryGhoul/prueba/blob/master/raidendx-flyer.jpg)
 ![](https://github.com/FurryGhoul/prueba/blob/master/rddx2.JPG)
 
+* Raiden III (2005): After an 11-year break, the Japanese studio MOSS (created by ex employees of Seibu Kaihatsu) decided to revive the popular franchise by developing a sequel of Raiden with the license of its creators Seibu Kaihatsu. It was published in Japan by Taito, in Europe by 505 Games and in North America by UFO Interactive Games. In 2014, the game was released on Steam. The game was available in Arcade machines, PlayStation, Microsoft Windows and more platforms.
+    This new game of the saga included a new 3D scrolling system, that allowed the player to climb, descend and move vertically. Also the blue laser gun was reworked to be a continuous laser beam instead of single laser bullets and the purple plasma gun implemented in Raiden II was replaced by a green proton laser that worked just like the blue laser but bending up to 45 degrees to the direction the spaceship was moving.
+
+![](https://github.com/FurryGhoul/prueba/blob/master/407029-raiden_iii.jpg)
+![](https://github.com/FurryGhoul/prueba/blob/master/raiden3-2.jpg)
+
+* Raiden IV (2007): The fifth instalment of the Raiden series was also developed by MOSS and the Arcade version was published by Taito in Japan and by UFO Interactive Games in Europe and North America. The PC version was distributed worldwide by H2 Interactive. The game was also available for XBox 360 and PlayStation 3. The game was very much the same as the other games from the saga.
+    The version Raiden IV: Overkill included 2 new missions, 3 fighters,  the Overkill mode and a Replay and Gallery mode.
+The game didn’t have much of a success because of an abusive use of paid downloadable content and because the game only had half the levels it claimed, as the other half just repeated the first one.
+
+![](https://github.com/FurryGhoul/prueba/blob/master/Raiden4x360_art.jpg)
+![](https://github.com/FurryGhoul/prueba/blob/master/yqznoaflrpaafavib9y5.jpg)
+
+* Raiden V (2016): This recent sequel of the arcade game adapted only for XBox One, was developed and distributed by MOSS. It was a success but according to the fans, the lack of a cooperative mode was a huge disappointment, as it was one of the distinctive features that the game had since the very beginning and it was a very attractive factor.
+    In order to fill the whole screen, in this game MOSS decided to include a huge ultra futuristic UI where you could find a minimap in the right bottom corner that showed the position of the enemies, a live video transmission with your allies in the right top corner, a graph with your progress in the left and your current stats in the left bottom corner.
+    The player can choose between 3 different fighters that had variations in their stats: Azuma (Japan), Spirit of Dragon (USA)  and Moulin Rouge (France).
+
+![](https://github.com/FurryGhoul/prueba/blob/master/Raiden5Cover.jpg)
+![](https://github.com/FurryGhoul/prueba/blob/master/raiden5-v-04-29-16-1.png)
+
