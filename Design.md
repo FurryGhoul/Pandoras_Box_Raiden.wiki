@@ -344,6 +344,8 @@ This objects increase the atack of the player when the player collides with them
 
 **Normal Missile**: 
 
+![](https://github.com/FurryGhoul/prueba/blob/master/missilelalala.png)
+
 **Level 1**: **2** missiles in paralel.
 
 **Level 2**: **3** paralel missiles, **1** first and then **2** that follow the first one. 
@@ -352,6 +354,8 @@ This objects increase the atack of the player when the player collides with them
 
 
 **Heat Missile**:
+
+![](https://github.com/FurryGhoul/prueba/blob/master/heatlalala.png)
 
 **Level 1**: **2** missiles that follow the enemy.
 
