@@ -21,7 +21,8 @@ Due to the success of the original title, the game had several sequels which lau
 
     This game was developed by Seibu Kaihatsu and Kinesoft (port for Windows), and was published for Arcade machines by Seibu Kaihatsu and Fabtek, and later for Windows 98 and PlayStation by some others publishers.
 The PlayStation version was called The Raiden Project and included both the first and the second games.
-![](https://github.com/FurryGhoul/prueba/blob/master/RaidenII_arcadeflyer.png)
+
+    ![](https://github.com/FurryGhoul/prueba/blob/master/RaidenII_arcadeflyer.png)
 ![](https://github.com/FurryGhoul/prueba/blob/master/raiden2c.png)
 
 * _Raiden DX_ (1994): It was the third release of the _Raiden_ series. Developed for Arcade machines by Seibu Kaihatsu and published by themselves in Japan, by Kinesoft in North America and later on was adapted for PlayStation by two other companies.
