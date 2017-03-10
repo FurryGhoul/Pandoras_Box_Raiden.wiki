@@ -291,17 +291,16 @@ The player can catch two types of "good" objects: Bonus objects and powerups.
 
 Those are objects which increase the puntuation of the player when the player collides with them:
 
-**Medalls**:
+![](https://github.com/FurryGhoul/prueba/blob/master/Ninja_and_dragon.png)
+**Medalls**: Gives 500 points.
 
+![](https://github.com/FurryGhoul/prueba/blob/master/Ninja_and_dragon.png)
+**Dog**: Gives 3000 points.
 
-**Little Samurai**:
-
-
-**Dragon**: 
 
 ###Powerups
 
-This objects increase the atack of the player when the player collides with them. They are divided into two categoryes, and each one has two different powerups. If the same powerup is picked up by the player twice, it will level up, increasing the player's attack power.
+This objects increase the atack of the player when the player collides with them. They are divided into two categoryes, and each one has two different powerups. If the same powerup is picked up by the player twice, it will level up, increasing the player's attack power. If you pick a different type of powerup when already having a different one, it conservates the actual level. If a powerup is picked when already having the maximum level of that powerup, it gives the player 5000 points.
 
 **Multiple shot**: 
 
@@ -323,11 +322,39 @@ Level 8: It shoots **7** shots with an arc shape, which hit almos everything tha
 
 **Laser shot**:
 
+Level 1: Shoots **2** lasers. Each laser deals the same damage than a normal bullets.
 
-**Normal Missile**:
+Level 2: Shots **5** lasers/ shot each.
+
+Level 3: The level two is duplicated, so the ship throws **2** rows of **5** lasers/shot.
+
+Level 4: Adds a row of 3 lasers/shot in the middle of the two previous ones
+
+Level 5: The added row of 3 lasers/shot becomes 5 lasers/shot.
+
+Level 6: 2 rows of 2 lasers/shot are added on top of the burst between the side and center rows (one in each side).
+
+Level 7: 4 rows of 5 lasers/shot.
+
+Level 8: Shoots a giant beam that deals massive damage.
+
+**Normal Missile**: 
+
+Level 1: 2 missiles in paralel.
+
+Level 2: 3 paralel missiles, 1 first and then 2 that follow the first one. 
+
+Level 3: 4 parallel missiles, 2 in the front l and 2 behind
 
 
 **Heat Missile**:
+
+Level 1: 2 missiles that follow the enemy.
+
+Level 2: 4 missiles thet follow the enemy faster.
+
+Level 3: 4 bigger missiles that follow the player.
+
 
 ##Controlls
 
