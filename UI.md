@@ -78,7 +78,7 @@ After dying you will have the chance to continue if you spend more credits. This
 
 #Text fonts
 
-The font of the letters and numbers of the game is the one below. It's mostly used in yellow and red but there are also some texts in green.
+The font of the letters and numbers of the game is the one below. It's mostly used in red and yellow but there are also some texts in green.
 
 <img src="https://github.com/FurryGhoul/prueba/blob/master/FontImage.png" width="700">
 
