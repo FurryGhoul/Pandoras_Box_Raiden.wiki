@@ -74,20 +74,20 @@ There are several types of different Shoot ‘em ups, distinguished by their des
 
 * **Rail shooters:** The player is limited to move around the screen while the game follows a specific route. These game often use an “into the screen” perspective, which means that the camera is placed right behind the player and moves “into the screen”. Some example of this type are _Space Harrier_ (1985), _Panzer Dragon_ (1995) and _Star Fox 64_ (1997).
 
-    <img src="https://github.com/FurryGhoul/prueba/blob/master/Space_Harrier_Gameplay.png" width="250">
+    <img src="https://github.com/FurryGhoul/prueba/blob/master/Space_Harrier_Gameplay.png" height="308">
 <img src="https://github.com/FurryGhoul/prueba/blob/master/Panzer_Dragoon.jpg" width="250">
 <img src="https://github.com/FurryGhoul/prueba/blob/master/N64starfox2.jpg" width="250">
 
 * **Tube shooters:** They are fixed shooters where the player and enemies’ axis has been bend into the shape of a tube, which gives a 2D sensation. _Torus Trooper_ (2004) is an example of this type.
 
-    <img src="https://github.com/FurryGhoul/prueba/blob/master/torus-trooper-13.jpg" width="300">
+    <img src="https://github.com/FurryGhoul/prueba/blob/master/torus-trooper-13.jpg" width="350">
 
 * Scrolling shooters:
  - Vertical: The game is seen from above and the player goes up the screen. Raiden is an example of this type.
 
  - Horizontal: The game is seen from the side, and the player moves horizontally. _R-Type_ (1987) was a famous game of this kind.
 
-    <img src="https://github.com/FurryGhoul/prueba/blob/master/R-Type.jpg" width="300">
+    <img src="https://github.com/FurryGhoul/prueba/blob/master/R-Type.jpg" width="350">
 
  - Isometric: Very few games such as Sega’s Zaxxon (1982) used an isometric point of view.
 
