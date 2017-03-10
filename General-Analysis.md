@@ -2,7 +2,7 @@ Raiden is a vertical top scrolling shoot ‘em up arcade game that was developed
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/Raiden_arcadeflyer.png)
 
-![](https://github.com/FurryGhoul/prueba/blob/master/raiden.png | width=400 height=270)
+![](https://github.com/FurryGhoul/prueba/blob/master/raiden.png | width="400" height="270")
 
 #Technical specifications
 
