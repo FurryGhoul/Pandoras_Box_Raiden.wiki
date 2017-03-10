@@ -304,6 +304,8 @@ This objects increase the atack of the player when the player collides with them
 
 **Multiple shot**: 
 
+![](https://github.com/FurryGhoul/prueba/blob/master/POWERUP%20RED.png)
+
 **Level 1**: Is the basic shot. It consists of two sprites of the same bullet, but counts as one bullet.
 
 **Level 2**: Shoots two basic shots that go to the same direction
@@ -321,6 +323,8 @@ This objects increase the atack of the player when the player collides with them
 **Level 8**: It shoots **7** shots with an arc shape, which hit almos everything that is on the screen.
 
 **Laser shot**:
+
+![](https://github.com/FurryGhoul/prueba/blob/master/POWERUP%20BLUE.png)
 
 **Level 1**: Shoots **2** lasers. Each laser deals the same damage than a normal bullets.
 
