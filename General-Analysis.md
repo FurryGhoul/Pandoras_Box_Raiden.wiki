@@ -40,8 +40,8 @@ The PlayStation version was called The Raiden Project and included both the firs
 
     This new game of the saga included a new 3D scrolling system, that allowed the player to climb, descend and move vertically. Also the blue laser gun was reworked to be a continuous laser beam instead of single laser bullets and the purple plasma gun implemented in Raiden II was replaced by a green proton laser that worked just like the blue laser but bending up to 45 degrees to the direction the spaceship was moving.
 
-    ![](https://github.com/FurryGhoul/prueba/blob/master/407029-raiden_iii.jpg)
-![](https://github.com/FurryGhoul/prueba/blob/master/raiden3-2.jpg)
+    <img src="https://github.com/FurryGhoul/prueba/blob/master/407029-raiden_iii.jpg" width="250">
+<img src="https://github.com/FurryGhoul/prueba/blob/master/raiden3-2.jpg" width="250">
 
 * _Raiden IV_ (2007): The fifth instalment of the Raiden series was also developed by MOSS and the Arcade version was published by Taito in Japan and by UFO Interactive Games in Europe and North America. The PC version was distributed worldwide by H2 Interactive. The game was also available for XBox 360 and PlayStation 3. The game was very much the same as the other games from the saga.
 
@@ -56,8 +56,8 @@ The PlayStation version was called The Raiden Project and included both the firs
 
     The player can choose between 3 different fighters that had variations in their stats: _Azuma_ (Japan), _Spirit of Dragon_ (USA)  and _Moulin Rouge_ (France).
 
-    ![](https://github.com/FurryGhoul/prueba/blob/master/Raiden5Cover.jpg)
-![](https://github.com/FurryGhoul/prueba/blob/master/raiden5-v-04-29-16-1.png)
+    <img src="https://github.com/FurryGhoul/prueba/blob/master/Raiden5Cover.jpg" width="250">
+<img src="https://github.com/FurryGhoul/prueba/blob/master/raiden5-v-04-29-16-1.png" height="325">
 
 #Genre
 
