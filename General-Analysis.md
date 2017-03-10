@@ -90,4 +90,3 @@ There are several types of different Shoot ‘em ups, distinguished by their des
  - Isometric: Very few games such as Sega’s Zaxxon (1982) used an isometric point of view.
 
     ![](https://github.com/FurryGhoul/prueba/blob/master/Zaxxon.png)
-
