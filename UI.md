@@ -87,3 +87,7 @@ The font of the letters and numbers of the game is the one below. It's mostly us
 ![](https://github.com/FurryGhoul/prueba/blob/master/Red_font.png)
 
 <img src="https://github.com/FurryGhoul/prueba/blob/master/Font.png" width="800">
+
+<img src="https://github.com/FurryGhoul/prueba/blob/master/Yellow_Font.png" width="800">
+
+<img src="https://github.com/FurryGhoul/prueba/blob/master/Red_font.png" width="800">
