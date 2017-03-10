@@ -82,4 +82,4 @@ The font of the letters and numbers of the game is the one below. It's mostly us
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/Font.png)
 
-<img src="https://github.com/FurryGhoul/prueba/blob/master/Font.png" width="400">
+<img src="https://github.com/FurryGhoul/prueba/blob/master/Font.png" width="800">
