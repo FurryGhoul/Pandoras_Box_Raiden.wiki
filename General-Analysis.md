@@ -21,4 +21,13 @@ Due to the success of the original title, the game had several sequels which lau
     This game was developed by Seibu Kaihatsu and Kinesoft (port for Windows), and was published for Arcade machines by Seibu Kaihatsu and Fabtek, and later for Windows 98 and PlayStation by some others publishers.
 The PlayStation version was called The Raiden Project and included both the first and the second games.
 ![](https://github.com/FurryGhoul/prueba/blob/master/RaidenII_arcadeflyer.png)
+![](https://github.com/FurryGhoul/prueba/blob/master/raiden2c.png)
+
+* Raiden DX (1994): It was the third release of the Raiden series. Developed for Arcade machines by Seibu Kaihatsu and published by themselves in Japan, by Kinesoft in North America and later on was adapted for PlayStation by two other companies.
+    It was very similar to the previous games as it had almost the same levels, bosses and weapons as Raiden II. Even though, it brought a new system of stages that changed a lot the gameplay experience from each other. The first was the Alpha and it  was a 15-minute level where you had 3 lives but no chance to continue after those lives were consumed, and thus the player had to restart the whole level if he died for a fourth time.
+    The second was the Beta stage and it was good for beginners, as it only went from level 1 to 5. Very similar to Raiden II.
+    The third and last was the Charlie stage and it had the 8 levels from Raiden II and an extra one. The difference was that the path that the levels followed was mixed with new parts and changed the way the levels were played. Also, new enemies, increased frequency of spawn, attack formations and attack patterns were implemented.
+
+![](https://github.com/FurryGhoul/prueba/blob/master/raidendx-flyer.jpg)
+![](https://github.com/FurryGhoul/prueba/blob/master/rddx2.JPG)
 
