@@ -304,56 +304,56 @@ This objects increase the atack of the player when the player collides with them
 
 **Multiple shot**: 
 
-Level 1: Is the basic shot. It consists of two sprites of the same bullet, but counts as one bullet.
+**Level 1**: Is the basic shot. It consists of two sprites of the same bullet, but counts as one bullet.
 
-Level 2: Shoots two basic shots that go to the same direction
+**Level 2**: Shoots two basic shots that go to the same direction
 
-Level 3: Shoots **3** shots in an arc shape.
+**Level 3**: Shoots **3** shots in an arc shape.
 
-Level 4: It increases the damage of each projectile. It is graphically represented by adding one sprite of bullet to the groups of 2.
+**Level 4**: It increases the damage of each projectile. It is graphically represented by adding one sprite of bullet to the groups of 2.
 
-Level 5: The bullets go back to being 2 sprites of bullet, but shots **5** shots with an arc shape.
+**Level 5**: The bullets go back to being 2 sprites of bullet, but shots **5** shots with an arc shape.
 
-Level 6: The damage of the bullets is increased again like in level 4.
+**Level 6**: The damage of the bullets is increased again like in level 4.
 
-Level 7: The damage of the bullets is increased yet again, represented by 4 sprites of bullets per shot. The arc in which bullets are shot becomes wider.
+**Level 7**: The damage of the bullets is increased yet again, represented by 4 sprites of bullets per shot. The arc in which bullets are shot becomes wider.
 
-Level 8: It shoots **7** shots with an arc shape, which hit almos everything that is on the screen.
+**Level 8**: It shoots **7** shots with an arc shape, which hit almos everything that is on the screen.
 
 **Laser shot**:
 
-Level 1: Shoots **2** lasers. Each laser deals the same damage than a normal bullets.
+**Level 1**: Shoots **2** lasers. Each laser deals the same damage than a normal bullets.
 
-Level 2: Shots **5** lasers/ shot each.
+**Level 2**: Shots **5** lasers/ shot each.
 
-Level 3: The level two is duplicated, so the ship throws **2** rows of **5** lasers/shot.
+**Level 3**: The level two is duplicated, so the ship throws **2** rows of **5** lasers/shot.
 
-Level 4: Adds a row of **3** lasers/shot in the middle of the two previous ones
+**Level 4**: Adds a row of **3** lasers/shot in the middle of the two previous ones
 
-Level 5: The added row of **3** lasers/shot becomes **5** lasers/shot.
+**Level 5**: The added row of **3** lasers/shot becomes **5** lasers/shot.
 
-Level 6: **2** rows of **2** lasers/shot are added on top of the burst between the side and center rows (one in each side).
+**Level 6**: **2** rows of **2** lasers/shot are added on top of the burst between the side and center rows (one in each side).
 
-Level 7: **4** rows of **5** lasers/shot.
+**Level 7**: **4** rows of **5** lasers/shot.
 
-Level 8: Shoots a giant beam that deals massive damage.
+**Level 8**: Shoots a giant beam that deals massive damage.
 
 **Normal Missile**: 
 
-Level 1: **2** missiles in paralel.
+**Level 1**: **2** missiles in paralel.
 
-Level 2: **3** paralel missiles, **1** first and then **2** that follow the first one. 
+**Level 2**: **3** paralel missiles, **1** first and then **2** that follow the first one. 
 
-Level 3: **4** parallel missiles, **2** in the front and **2** behind
+**Level 3**: **4** parallel missiles, **2** in the front and **2** behind
 
 
 **Heat Missile**:
 
-Level 1: **2** missiles that follow the enemy.
+**Level 1**: **2** missiles that follow the enemy.
 
-Level 2: **4** missiles thet follow the enemy faster.
+**Level 2**: **4** missiles thet follow the enemy faster.
 
-Level 3: **4** bigger missiles that follow the player.
+**Level 3**: **4** bigger missiles that follow the player.
 
 
 ##Controlls
