@@ -8,7 +8,7 @@ When we open the game, the first screen we can see is space themed start screen 
 
 ###Game preview
 
-If we don’t introduce any coin to the arcade, a video of the gameplay will start reproducing, while the “GAME OVER” red text will appear in the middle of the screen so you can see it’s just a preview of the game.
+If we don’t introduce any coin to the arcade, a video of the gameplay will start reproducing, while the “GAME OVER” red text will appear in the middle of the screen so you can see it’s just a preview of the game. At the bottom of the screen there is the logo of the developers Seibu Kaihatsu.
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/0004.png)
 
