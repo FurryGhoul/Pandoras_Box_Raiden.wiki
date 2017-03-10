@@ -45,6 +45,7 @@ The PlayStation version was called The Raiden Project and included both the firs
 ![](https://github.com/FurryGhoul/prueba/blob/master/yqznoaflrpaafavib9y5.jpg)
 
 * _Raiden V_ (2016): This recent sequel of the arcade game adapted only for XBox One, was developed and distributed by MOSS. It was a success but according to the fans, the lack of a cooperative mode was a huge disappointment, as it was one of the distinctive features that the game had since the very beginning and it was a very attractive factor.
+
 In order to fill the whole screen, in this game MOSS decided to include a huge ultra futuristic UI where you could find a minimap in the right bottom corner that showed the position of the enemies, a live video transmission with your allies in the right top corner, a graph with your progress in the left and your current stats in the left bottom corner.
     The player can choose between 3 different fighters that had variations in their stats: _Azuma_ (Japan), _Spirit of Dragon_ (USA)  and _Moulin Rouge_ (France).
 
