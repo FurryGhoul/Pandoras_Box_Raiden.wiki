@@ -82,12 +82,12 @@ There are several types of different Shoot ‘em ups, distinguished by their des
     ![](https://github.com/FurryGhoul/prueba/blob/master/torus-trooper-13.jpg)
 
 * Scrolling shooters:
-** Vertical: The game is seen from above and the player goes up the screen. Raiden is an example of this type.
+*- Vertical: The game is seen from above and the player goes up the screen. Raiden is an example of this type.
 
-** Horizontal: The game is seen from the side, and the player moves horizontally. _R-Type_ (1987) was a famous game of this kind.
+*- Horizontal: The game is seen from the side, and the player moves horizontally. _R-Type_ (1987) was a famous game of this kind.
     ![](https://github.com/FurryGhoul/prueba/blob/master/R-Type.jpg)
 
-** Isometric: Very few games such as Sega’s Zaxxon (1982) used an isometric point of view.
+*- Isometric: Very few games such as Sega’s Zaxxon (1982) used an isometric point of view.
 
     ![](https://github.com/FurryGhoul/prueba/blob/master/Zaxxon.png)
 
