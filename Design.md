@@ -6,7 +6,7 @@ The version which is accepted by most of the other webpages that contain raiden 
 
 ##Graph of the plotline
 
-![](https://github.com/FurryGhoul/prueba/blob/master/masJODIDOplotline.png)
+![](https://github.com/FurryGhoul/prueba/blob/master/auygfckjashvjhvc.png)
 
 
 #Analysis of each level
