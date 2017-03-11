@@ -1,2 +1,4 @@
-![](https://drive.google.com/open?id=0B3GVRAFVN3yoMFFNYldaUFkwaHM)
-(Text)
+All our sprites were obtained from M.A.M.E. (Multiple Arcade Machine Emulator).
+We found them sorted by different color sets. The enemies that die with one single hit only use their base color set. The ones that die after more than one bullet, however, also use the color set #F, since they turn in la light-purplish tone when they get hit by something. Blue neon sprites and power ups animations use the color set #4, and the “middle sized” and biggest enemies use the color set #C, which utilizes red and yellow tones, since it is used to represent enemies that are about to explode as well as the explosions themselves.
+
+You can find all the sprite sheets here.
