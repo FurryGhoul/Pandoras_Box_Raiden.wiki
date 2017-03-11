@@ -18,8 +18,14 @@ When we introduce a coin, the previous video will stop and the screen will chang
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/0002.png)
 
+###Loading screen
+
+When you choose the number of players, the game will star loading the level and a loading screen will appear for a seconds.
+
+![](https://github.com/FurryGhoul/prueba/blob/master/loading_screen.png)
+
 ###In-game
-After choosing the number of players, the game will start. Depending on what we chose, one or two fighters will appear in the aircraft carrier and they will take off to start the adventure. Then the players will have to try to beat all the enemies without being harmed to pass to the next level.
+After loading the level, the game will start. Depending on what we chose, one or two fighters will appear in the aircraft carrier and they will take off to start the adventure. Then the players will have to try to beat all the enemies without being harmed to pass to the next level.
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/0003.png)
 ![](https://github.com/FurryGhoul/prueba/blob/master/0010.png)
