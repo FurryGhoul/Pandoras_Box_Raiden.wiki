@@ -251,7 +251,7 @@ The level starts in the space in the middle of nowhere. Then the player flies ab
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(4).png)
 
-**Spider turrets**:  They are “In-out turrets” that follow a segment going just in both directions of the same axis. They are in while moving and go out and shoot a single bullet. They die with 4 bullets and give 250.
+**Spider turrets**:  They are “In-out turrets” that follow a segment going just in both directions of the same axis. While moving they go in and out and shoot a single bullet. They die with 4 bullets and give 250.
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(3).png)
 
