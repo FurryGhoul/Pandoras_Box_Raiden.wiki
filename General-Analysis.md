@@ -1,4 +1,4 @@
-Raiden is a vertical top scrolling shoot ‘em up arcade game that was developed by Seibu Kaihatsu. It was first released in September of 1990 for Arcade machines and it featured a single player or 2 player cooperative gameplay, that consisted on taking control of a very advanced spaceship to fight against the aliens that were trying to conquer the planet.
+Raiden is a vertical top scrolling shoot‘em up arcade game that was developed by Seibu Kaihatsu. It was first released in September of 1990 for arcade machines and it featured a single player or 2 player cooperative gameplay, that consisted on taking control of a very advanced spaceship to fight against the aliens that were trying to invade the planet.
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/Raiden_arcadeflyer.png)
 
@@ -7,16 +7,16 @@ Raiden is a vertical top scrolling shoot ‘em up arcade game that was developed
 
 #Technical specifications
 
-The game resolution of _Raiden_ on an Arcade machine was 256x224 pixels (vertical) with 2048 colours and it supported the video modes Color, Portrait, Raster. The CPU it used was a (2x) V30 (@ 10 MHz).The sound output was Amplified Mono produced by a YM3812 (@ 3.579545 MHz), OKI6295 (@ 1 MHz). The controllers used in the game were a Joystick and two buttons per player.
+The game resolution of _Raiden_ on an arcade machine was 256x224 pixels (vertical) with 2048 colours and it supported the video modes Color, Portrait, Raster. The CPU it used was a (2x) V30 (@ 10 MHz).The sound output was Amplified Mono produced by a YM3812 (@ 3.579545 MHz), OKI6295 (@ 1 MHz). The controllers used in the game were a Joystick and two buttons per player.
 
 #History of the game
 
 The game was distributed by different companies over different countries. Tecmo distributed the game in Japan, Fabtek in North America, IBL Corporation in South Korea and other countries had other distributors.
-After being released for Arcade machines Raiden was also launched in the Atari Falcon, Atari Jaguar, Atari Lynx, MS-DOS and the PC Engine. There was also a prototype version of the game that ran in the Amiga, but it was never released.
+After being released for arcade machines Raiden was also launched in the Atari Falcon, Atari Jaguar, Atari Lynx, MS-DOS and the PC Engine. There was also a prototype version of the game that ran in the Amiga, but it was never released.
 On 2002, PlayStation adapted the game for their consoles but it was only available in Japan. The game is currently available in the Japanese PlayStation Network store for PS3 and PSP.
 More recently, the game has been adapted for Microsoft Windows and mobile phone.
 
-Due to the success of the original title, the game had several sequels which launched for many different machines:
+Due to the success of the original title, the game had several sequels which were launched for many different machines:
 
 * _Raiden II_ (1993): In the second part of this saga, the plot continues with the ending of the first Raiden. After the World Alliance Military beats the invasors, the remaining aliens group up to strike again and so, the Raiden spaceship is given a new plasma gun, which auto-locks onto enemies and deals moderate damage.
 
@@ -61,7 +61,7 @@ The PlayStation version was called The Raiden Project and included both the firs
 
 #Genre
 
-Raiden belongs to the shoot ‘em up genre, which is a subgenre of the shooter genre and consists of facing (usually alone) a very large amount of enemies while dodging their attacks. This genre of video games requires the player to have very fast reactions and to memorize the levels and enemy attack patterns.
+Raiden belongs to the shoot‘em up genre, which is a subgenre of the shooter genre and consists of facing (usually alone) a very large amount of enemies while dodging their attacks. This genre of video games requires the player to have very fast reactions and to memorize the levels and enemy attack patterns.
 The first game of this genre was _Spacewar!_ (1962) but the most famous was _Space Invaders_ (1978). This genre became very popular during the 80’s and early 90’s.
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/Spacewar1.png)
@@ -69,7 +69,7 @@ The first game of this genre was _Spacewar!_ (1962) but the most famous was _Spa
 
 ##Types
 
-There are several types of different Shoot ‘em ups, distinguished by their design, viewpoint and movement:
+There are several types of different Shoot‘em ups, distinguished by their design, viewpoint and movement:
 * **Fixed shooters:** The player and the enemies’ movement is restricted to a single axis and the bullets from both teams travel perpendicularly between them. The screen doesn’t move, which means that all the action of each level will happen in the same screen. Space Invaders is an example of this type.
 
 * **Rail shooters:** The player is limited to move around the screen while the game follows a specific route. These game often use an “into the screen” perspective, which means that the camera is placed right behind the player and moves “into the screen”. Some example of this type are _Space Harrier_ (1985), _Panzer Dragon_ (1995) and _Star Fox 64_ (1997).
