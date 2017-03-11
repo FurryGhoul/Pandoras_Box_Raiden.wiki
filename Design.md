@@ -24,19 +24,19 @@ The level starts in an aircraft in the middle of the sea, but quickly turns into
 **Bonus plane**: It’s an arrow shaped plane which shoots three bullets at once with an arc shape. If the player manages to destroy it, the plane will drop a powerup. They are killed with 17 hits and give 480 points.
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(2.1).png)  
-**Tank**: The tanks are in the ground. They move with a defined route in the ground which makes sense with the physical layout. They shoot sporadically and with not much cadence, but won’t stop shooting until they are killed or the player advances in the level. Tanks won’t kill the player upon contact, as they are supposed to be on the ground while the player is flying. You can destroy the tank’s turret with 2 hits and the tank will still move, but you can kill the enemy by shooting it one more time. They give 130 points.
+**Tank**: The tanks are in the ground. They move with a defined route in the ground which makes sense with the physical layout. They shoot sporadically and with not much cadence, but won’t stop shooting until they are killed or the player advances in the level. They are in the ground so won’t kill the player upon contact. You can destroy the tank’s turret with 2 hits and the tank will still move, but you can kill the enemy by shooting it one more time. They give 130 points.
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(3.1).png)  
-**Medium shooters**: They are way bigger than light shooters, and shoot two rows of bullets every few seconds. If the player ignores them, they will disappear and appear from behind. If they are ignored once again they won’t appear anymore. It takes 21 hits to take them down and give 480 points.
+**Medium shooters**: They are way bigger than light shooters, and shoot two rows of bullets every few seconds. If the player doesn't manage to kill them, they will disappear and appear from behind. They die with 21 hits and give 480 points.
  
 ![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(4.1).png)  
-**Mega Tanks**: They move just in one direction, and perform circular bursts of bullets every 2 seconds. If the player . ignores them, they will disappear from behind. If the player collides with them, nothing will happen, as they are supposed to be in the ground. They are killed with 30 bullets  and they give 1120 points.
+**Mega Tanks**: They move just in one direction, and perform circular bursts of bullets every 2 seconds. If the player . ignores them, they will disappear from behind. They are in the ground so won’t kill the player upon contact. They die with 30 bullets  and they give 1120 points.
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(5.1).png?raw=true)  
-**Turrets**: They act like tanks but don’t move at any time. They are killed with 4 bullets and give 180 points.
+**Turrets**: They act like tanks but don’t move at any time. They are in the ground so won’t kill the player upon contact. They are killed with 4 bullets and give 180 points.
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(6.1).png?raw=true)  
-**Heavy shooters**: They are as big as medium shooters, but deliver a way bigger burst. They shoot double rows of bullets which can be destroyed by the player’s bullets. If the player ignores them, they will remain in the screen until the final boss is killed. They are killed with 30 bullets and give 480 points.
+**Heavy shooters**: They are as big as medium shooters, but deliver a way bigger burst. They shoot double rows of bullets which can be destroyed by the player’s bullets. They are killed with 30 bullets and give 480 points.
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(7).png)  
 **Mines**: They remain in the middle of the screen, and if they are killed or explode by themselves, they will deliver a circular bullet attack. They are killed with 4 bullets and give 180 points.
@@ -61,19 +61,19 @@ The level starts in what seems to be a military base. Then, the player has to pa
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(11).png)  
 
-**Trains**: It doesn’t seem to attack you, however you can destroy them and they move like an enemy. They move through train tracks, and have a locomotive and some wagons behind, the number of them varies, with a maximum of 3 and a minimum of 1. Locomotives are killed with 8 hits and give 480 points. When they are killed, the wagons stop moving. Individually with 5 hits and give 580 points.
+**Trains**: It doesn’t seem to attack you, however you can destroy them and they move like an enemy. They move through train tracks, and have a locomotive and some wagons behind, the number of them varies, with a maximum of 3 and a minimum of 1. They are in the ground so won’t kill the player upon contact. Locomotives are killed with 8 hits and give 480 points. When they are killed, the wagons stop moving. Individually with 5 hits and give 580 points.
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(12).png)  
 
-**Ships**: They move in one direction and shoot bullets in the same way that tanks. The player is not killed by collision with them, as they are not in the air. They drop a atack bonus when they die. They are killed with 13 hits and give 340 points.
+**Ships**: They move in one direction and shoot bullets in the same way that tanks.  They are in the ground so won’t kill the player upon contact. They drop a atack bonus when they die. They are killed with 13 hits and give 340 points.
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(13).png)  
 
-**Ship tanks**: They are like normal tanks but travel by water. They are in the ground so won’t kill the enemy upon contact.
+**Ship tanks**: They are like normal tanks but travel by water. They are in the ground so won’t kill the player upon contact.
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(14).png)  
 
-**Long megatank**: They shoot rows of big bullets. The tank moves backwards while shooting.. The player is not killed by collision with them, as they are not in the air. They are killed with 120 hits and give 880 points.
+**Long megatank**: They shoot rows of big bullets. The tank moves backwards while shooting. They are in the ground so won’t kill the player upon contact. They are killed with 120 hits and give 880 points.
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(15).png)  
 
@@ -106,21 +106,21 @@ It starts in a military base (music changes), but quickly it becomes what seems 
 ![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(20).png) 
 ![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(21).png)
 
-**In-Out turrets**: They come out from a sort of hole and shoot one bullet and then go in again. After a second they go out and shoot and so on.Player can shoot them whether they are in or out. The time between going in and out is 2 seconds. They are in the ground so won’t kill the enemy upon contact. They die with 16 hits and give 300 points.
+**In-Out turrets**: They come out from a sort of hole and shoot one bullet and then go in again. After a second they go out and shoot and so on.Player can shoot them whether they are in or out. The time between going in and out is 2 seconds. They are in the ground so won’t kill the player upon contact. They die with 16 hits and give 300 points.
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(22).png)   
 
-**Ships In-Out turrets**: They are ships which move horizontally. They contain 2 “In-Out Turrets” that shoot bursts of bullets. They are in the ground so won’t kill the enemy upon contact. In the middle of the ship there is a box that can be destroyed with 24 bullets and sinks the ship killing both In-Out-Turrets. The whole enemy gives 700 points.
+**Ships In-Out turrets**: They are ships which move horizontally. They contain 2 “In-Out Turrets” that shoot bursts of bullets. They are in the ground so won’t kill the player upon contact. In the middle of the ship there is a box that can be destroyed with 24 bullets and sinks the ship killing both In-Out-Turrets. The whole enemy gives 700 points.
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(23).png)  
  
-**Heavy turrets**: They are static in ground and shoot bigger bullets than normal turrets. They are in the ground so won’t kill the enemy upon contact. They die with 4 hits and give 200 points.
+**Heavy turrets**: They are static in ground and shoot bigger bullets than normal turrets. They are in the ground so won’t kill the player upon contact. They die with 4 hits and give 200 points.
 
 **Medium shotgun shooters**: They are similar in size and shape to medium shooters (they use the same sprite) but resist more and shoot triple bullets by both wings every second. They die with 50 hits and give 600 points.
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(25).png)  
 
-**Medium ship**: They are rectangular shaped ships with a turret in the middle that goes in and out. The turret shoots 8 individual bullets that go towards the player with a very fast cadence every time they go out. Then goes in again and repeats. The time between going in and out is 2 seconds. It only moves vertically. The player is not killed by collision with them, as they are not in the air. They die with 45 hits and give 600 points.
+**Medium ship**: They are rectangular shaped ships with a turret in the middle that goes in and out. The turret shoots 8 individual bullets that go towards the player with a very fast cadence every time they go out. Then goes in again and repeats. The time between going in and out is 2 seconds. They are in the ground so won’t kill the player upon contact. It only moves vertically. The player is not killed by collision with them, as they are not in the air. They die with 45 hits and give 600 points.
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(26).png)
 ![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(27).png)
@@ -141,12 +141,12 @@ It starts in the desert (the music changes). Then it becomes a forest sometimes 
 ###Enemies
 ![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(28).png)  
 
-**Heavy disc turrets**: They shoot destroyable shots every second. They die with 4 shots and give 180 points.
+**Heavy disc turrets**: They shoot destroyable shots every second. They are in the ground so won’t kill the player upon contact. They die with 4 shots and give 180 points.
 
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(29).png)  
  
-**Long Tank**: They shoot 2 bullets from different positions that go towards the player and can move vertically or horizontally. They are in the ground so won’t kill the enemy upon contact. They die with 40 hits and give 1080 points.
+**Long Tank**: They shoot 2 bullets from different positions that go towards the player and can move vertically or horizontally. They are in the ground so won’t kill the player upon contact. They die with 40 hits and give 1080 points.
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(30).png)   
 
@@ -154,7 +154,7 @@ It starts in the desert (the music changes). Then it becomes a forest sometimes 
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(31).png)  
 
-**Little in-out turrets**: They are very small turrets that come out from a hole and shoot one bullet that goes towards the player every 2 seconds. The player is not killed by collision with them, as they are not in the air.  They can be shot whether they are in or out and die with 4 bullets and give 280 points.
+**Little in-out turrets**: They are very small turrets that come out from a hole and shoot one bullet that goes towards the player every 2 seconds. They are in the ground so won’t kill the player upon contact.  They can be shot whether they are in or out and die with 4 bullets and give 280 points.
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(32).png)  
 
@@ -162,7 +162,7 @@ It starts in the desert (the music changes). Then it becomes a forest sometimes 
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(33).png)  
 
-**Multiple turret tank**: They have one static turret in each corner another one that moves up and down in the middle that shoots V shaped rows of bullets.  Static turrets are normally covered, but every 3 seconds they are uncovered and two of them shoot rows of bullets towards the player. They move vertically through rails. The player is not killed by collision with them, as they are not in the air. They die with 200 bullets and give 3000 points. 
+**Multiple turret tank**: They have one static turret in each corner another one that moves up and down in the middle that shoots V shaped rows of bullets.  Static turrets are normally covered, but every 3 seconds they are uncovered and two of them shoot rows of bullets towards the player. They move vertically through rails. They are in the ground so won’t kill the player upon contact.. They die with 200 bullets and give 3000 points. 
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(34).png)  
 
@@ -185,7 +185,7 @@ Is a military base with some water zones (the music changes).
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(36).png)  
 
-**Train Tank**: They are tanks that follow rails and have “In out turrets”, that come out every 3 seconds and shot 4 individual bullets that go straight to the player with a high cadence. The player is not killed by collision with them, as they are not in the air. They are killed with 10 hits and give 740 points.
+**Train Tank**: They are tanks that follow rails and have “In out turrets”, that come out every 3 seconds and shot 4 individual bullets that go straight to the player with a high cadence. They are in the ground so won’t kill the player upon contact. They are killed with 10 hits and give 740 points.
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(37).png)   
 
@@ -197,7 +197,7 @@ Is a military base with some water zones (the music changes).
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(39).png)  
 
-**Destroyable shot tanks**: They act like tanks and have the same life but shoot bullets that can be destroyed. The player is not killed by collision with them, as they are not in the air. They give 180 points.
+**Destroyable shot tanks**: They act like tanks and have the same life but shoot bullets that can be destroyed. They are in the ground so won’t kill the player upon contact. They give 180 points.
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(40).png)  
 
@@ -230,7 +230,7 @@ This level starts in what seems to be a flying aircraft carrier which is destroy
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(6).png)  
 
-**Boss 6**: The boss consists of two moving engines that have two heads each one (the 4 heads are the same). The boss always shots single shots towards the player from each head. Each head dies with 100 hits and gives 2500 points. The boss fight ends when the 4 heads are destroyed. 
+**Boss 6**: The boss consists of two moving engines that have two heads each one (the 4 heads are the same). The boss always shots single shots towards the player from each head. Each head dies with 100 hits and gives 2500 points. The boss fight ends when the 4 heads are destroyed. No boss kills the player upon contact.
 
 ###Repeated enemies
 **Heavy turret**
@@ -255,7 +255,7 @@ The level starts in the space in the middle of nowhere. Then the player flies ab
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(3).png)
 
-**Boss 7**: Is a giant ship that has 2 “In-out turrets” in the left and another 2 in the right. They shoot every time they go out, and they go out every 2 seconds and shoot bursts of 3 bullets with no specific shape. The turrets with 100 hits each one. The boss has two “segments” below as it can be seen in the image, and spawns “spider turrets”. There is a central turret that shots curved rows of bullets. This is the core of the boss and dies with 200 hits. If the core is destroyed the boss fight ends, and the player is given 55000 points.
+**Boss 7**: Is a giant ship that has 2 “In-out turrets” in the left and another 2 in the right. They shoot every time they go out, and they go out every 2 seconds and shoot bursts of 3 bullets with no specific shape. The turrets with 100 hits each one. The boss has two “segments” below as it can be seen in the image, and spawns “spider turrets”. There is a central turret that shots curved rows of bullets. This is the core of the boss and dies with 200 hits. If the core is destroyed the boss fight ends, and the player is given 55000 points. No boss kills the player upon contact.
 
 ##Stage 8
 
@@ -278,7 +278,7 @@ The level starts in space, then changes to the enemy base, which is like a mecha
 Part 4: It is an “In-out turret” that shoot arc shaped bursts of 3 bullets every 2 seconds. They die with 40 hits and give 250 points
 Part 3: This part just spawns another “Part 2” whenever this one is destroyed. It dies with 55 hits and gives 2500 points. When this part is destroyed, it stops spawning “Part 2”, and when both are destroyed, part 1 starts moving.
 Part 2: Part two consists of two pieces that are the same, but when one is destroyed, the previous one substitutes it and “Part 3” spawns another one. Both parts 2 shoot a single bullet directed to the player every second(counting that we have 2 Part 2, there is a total of 4 bullets/second). Every piece dies with 50 hits and gives 400 points. 
-Part 1: This is the core of the boss. In its first phase he shoots double bullets in cross and X shape once, then after a second throws V shaped rows of bullets, and then starts the cycle again. This part can be destroyed without destroying parts 2 and 3, and will only do the first phase. However, if parts 2 and 3 are destroyed first, the core will start moving and shooting spiral shaped rows of bullets (partially impossible to doge). Part 1 dies with 675 hits, and gives no points to the player.
+Part 1: This is the core of the boss. In its first phase he shoots double bullets in cross and X shape once, then after a second throws V shaped rows of bullets, and then starts the cycle again. This part can be destroyed without destroying parts 2 and 3, and will only do the first phase. However, if parts 2 and 3 are destroyed first, the core will start moving and shooting spiral shaped rows of bullets (partially impossible to doge). Part 1 dies with 675 hits, and gives no points to the player. No boss kills the player upon contact.
  
 #Gameplay
 
