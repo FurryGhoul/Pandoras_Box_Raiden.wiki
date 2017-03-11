@@ -307,7 +307,7 @@ Those are objects which increase the puntuation of the player when the player co
 
 ###Powerups
 
-This objects increase the atack of the player when the player collides with them. They are divided into two categoryes, and each one has two different powerups. If the same powerup is picked up by the player twice, it will level up, increasing the player's attack power. If you pick a different type of powerup when already having a different one, it conservates the actual level. If a powerup is picked when already having the maximum level of that powerup, it gives the player 5000 points.
+This objects increase the atack of the player when the player collides with them. They are divided into two categoryes (Misiles and Shots), and each one has two different types. If the same powerup is picked up by the player twice, it will level up, increasing the player's attack power. If you pick a different type of powerup when already having a different one, it conservates the actual level. If a powerup is picked when already having the maximum level of that powerup, it gives the player 5000 points. The types of power of the different categoryes, change every few seconds if the player doesn't take them. Power ups only appear when certain enemies are killed or certain objects are destroyed, and fly around the screen until the player takes them. If the player ignores it, they disappear after a minute.
 
 **Multiple shot**: 
 
