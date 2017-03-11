@@ -8,7 +8,7 @@ When we open the game, the first screen we can see is space themed start screen 
 
 ###Game preview
 
-If we don’t introduce any coin to the arcade, a video of the gameplay will start reproducing, while the “GAME OVER” red text will appear in the middle of the screen so you can see it’s just a preview of the game. At the bottom of the screen there is the logo of the developers Seibu Kaihatsu.
+If we don’t introduce any coin to the arcade, a video of the gameplay will start reproducing, while the “GAME OVER” red text will appear in the middle of the screen so you can see it’s just a preview of the game. At the bottom of the screen there will be the logo of the developers Seibu Kaihatsu.
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/0004.png)
 
@@ -19,13 +19,13 @@ When we introduce a coin, the previous video will stop and the screen will chang
 ![](https://github.com/FurryGhoul/prueba/blob/master/0002.png)
 
 ###In-game
-After choosing the number of players, the game will start. Depending on what we chose, one or two fighters will appear in the aircraft carrier and they will take off to start the adventure. Then  the players will have to try to beat all the enemies without being harmed to pass to the next level.
+After choosing the number of players, the game will start. Depending on what we chose, one or two fighters will appear in the aircraft carrier and they will take off to start the adventure. Then the players will have to try to beat all the enemies without being harmed to pass to the next level.
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/0003.png)
 ![](https://github.com/FurryGhoul/prueba/blob/master/0010.png)
 
-On top of the screen we can see the number of lives remaining for each player as a red or blue plane. If there is no second player, the text “GAME OVER” and “INSERT COIN” will alternate.
-Above the lives of each player, we can see the number of points each une has gotten and in the middle the HI-SCORE.
+On top of the screen we can see the number of lives remaining for each player as a red or blue plane. If there is no second player, the text “GAME OVER” and “INSERT COIN” will appear instead.
+Above the lives of each player, we can see the number of points each one has gotten and in the middle the HI-SCORE.
 At the bottom of the screen the number of remaining bombs will show as grey triangles with a B in the middle at each player’s side of the screen.
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/0043.png)
