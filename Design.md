@@ -216,11 +216,11 @@ This level starts in what seems to be a flying aircraft carrier which is destroy
 
 ###Enemies
 
-![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(42).png)  
+![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(41).png)  
 
 **Asteroid**: It crosses the screen in a straight line, and kills the player upon contact. They die with 3 hits. When you destroy it you gain 400 points.
 
-![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(41).png)  
+![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(42).png)  
 
 **Light Shooter Lateral**: They act like light shooter kamikazes but are way faster. They die with 1 hit and give 200 points. 
 
