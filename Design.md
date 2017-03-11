@@ -298,11 +298,13 @@ The player can catch two types of "good" objects: Bonus objects and powerups.
 
 Those are objects which increase the puntuation of the player when the player collides with them:
 
-![](https://github.com/FurryGhoul/prueba/blob/master/medall.png)
 **Medalls**: Gives 500 points.
 
-![](https://github.com/FurryGhoul/prueba/blob/master/Its_a_dragon.png)
+![](https://github.com/FurryGhoul/prueba/blob/master/medall.png)
+
 **Dragon**: Gives 3000 points.
+
+![](https://github.com/FurryGhoul/prueba/blob/master/Its_a_dragon.png)
 
 
 ###Powerups
