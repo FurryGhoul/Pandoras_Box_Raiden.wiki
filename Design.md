@@ -270,7 +270,7 @@ The level starts in space, then changes to the enemy base, which is like a mecha
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(1).png)
 
-**Large Canon**: They shoot rows of bullets every 3 seconds, and can only rotate 90 degrees. They die with 25 hits and give 2500 points. (Reredactado)
+**Large Canon**: They shoot rows of bullets every 3 seconds, and can only rotate 90 degrees. They die with 25 hits and give 2500 points.
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/unknown.png)
 
