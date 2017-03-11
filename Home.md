@@ -1,6 +1,6 @@
 #GAME TITLE
 
-![]()  
+![](https://github.com/FurryGhoul/prueba/blob/master/title.jpg)  
 
 Raiden
 
@@ -10,7 +10,7 @@ Raiden is a scrolling shooter arcade game developed and published by Seibu Kaihe
 
 
 The plot of the game takes place in 2090 when planet Earth is attacked by the alien race Cranassians and in order to defeat them the Wolrd Alliance Military builds a new aircraft based on an alien one to fight back, the Raiden Supersonic Attack Fighter.  
-![]()
+![](https://github.com/FurryGhoul/prueba/blob/master/raiden%20screen.jpg)
 
 #TEAM MEMBERS
 
