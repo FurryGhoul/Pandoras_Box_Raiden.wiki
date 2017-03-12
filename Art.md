@@ -25,10 +25,10 @@ The player starts flying over a beach, where nothing seems to have happened. As 
 
 The player can also notice that aliens have built rails on the ground in order to let the first boss move.
 
-See this level's tilemap [heregt](https://github.com/FurryGhoul/prueba/blob/master/Sprites/Maps/Stage%201%20Tilemap.png).
+See this level's tilemap [here](https://github.com/FurryGhoul/prueba/blob/master/Sprites/Maps/Stage%201%20Tilemap.png).
 
 Stage 2:
 
-See this level's tilemap [heregt](https://github.com/FurryGhoul/prueba/blob/master/Sprites/Maps/Stage%202%20Tilemap.png)
-See this level's tilemap [heregt](https://github.com/FurryGhoul/prueba/blob/master/Sprites/Maps/Stage%203%20Tilemap.png)
-See this level's tilemap [heregt](https://github.com/FurryGhoul/prueba/blob/master/Sprites/Maps/Stage%205%20Tilemap.png)
+See this level's tilemap [2](https://github.com/FurryGhoul/prueba/blob/master/Sprites/Maps/Stage%202%20Tilemap.png)
+See this level's tilemap [3](https://github.com/FurryGhoul/prueba/blob/master/Sprites/Maps/Stage%203%20Tilemap.png)
+See this level's tilemap [5](https://github.com/FurryGhoul/prueba/blob/master/Sprites/Maps/Stage%205%20Tilemap.png)
