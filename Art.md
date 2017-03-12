@@ -2,9 +2,11 @@
 
 We couldn't find any kind of concept art of the game itself, but we think it could be based on some science fiction films from the 80's, such as the Empire Strikes Back (1980) or The last Starfighter (1984), since it shows a futuristic spaceship (that can shoot lasers) traveling through the space.
 
-**Shadows:**
+**Shadow and Side-scrolling systems:**
 
 A noticeable feature of Raiden is the implementation of shadows, that help the players somewhat determine the height they are flying on, as well as whether if the enemies are on the ground or not. The shadows, however, are not precise, since they don't change at all when elements of the map's heights do.
+
+It also features a small side-scrolling system, which allows the player to have a wider area to move and imposes a sensation of breadth.
 
 **Game mood:**
 
