@@ -10,7 +10,7 @@ It also features a small side-scrolling system, which allows the player to have 
 
 **Game mood:**
 
-Rather than by the colors of the stages, the mood of the game is mostly set by the explosions, since those cause a sensation of chaos when the outrageous number of enemies start being destroyed in the player's screen.
+Rather than by the colors of the stages, the mood of the game is mostly set by the bullets and explosions, since those cause a sensation of chaos when the outrageous number of enemies start shooting and being destroyed in the player's screen.
 
 **Stage analysis:**
 
