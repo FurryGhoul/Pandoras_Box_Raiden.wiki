@@ -88,4 +88,4 @@ The font of the letters and numbers of the game is the one below. It's mostly us
 
 <img src="https://github.com/FurryGhoul/prueba/blob/master/FontImage.png" width="650">
 
-You can find the sprite sheet without background [here](https://github.com/FurryGhoul/prueba/blob/master/Font.png).
+You can find the sprite sheet without background [here](https://github.com/FurryGhoul/prueba/blob/master/Sprites/Others/Font.png).
