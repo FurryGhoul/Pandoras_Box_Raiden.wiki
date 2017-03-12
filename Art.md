@@ -49,6 +49,11 @@ See this level's tilemap [here](https://github.com/FurryGhoul/prueba/blob/master
 
 **Stage 6:**
 
+Once stage 5 is completed, the player's airship takes off into space from a flying, semi destroyed platform and starts seeing asteroids.
+After a short while, he starts flying over a huge one, where he/she can witness some fossiles (both from alien vehicles and unknown creatures) and a crashed satellite, at some point. This inspires an hostile mood to the player, since he/she gets to see that this place is dangerous (and probably unknown) for the aliens themselves aswell.
+
+The two bosses are situated after unintelligible symbols on the ground and a stone ladder, and before what seems to be prehistoric constructions. They blink in multiple colors before starting the fight, and have two human heads each. This set of events might mean that this is not where aliens come from, and can get the player confused. 
+
 See this level's tilemap [6]().
 
 **Stage 7:**
