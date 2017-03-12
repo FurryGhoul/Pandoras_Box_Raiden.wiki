@@ -67,7 +67,7 @@ See this level's tilemap [here](https://github.com/FurryGhoul/prueba/blob/master
 
 It is here where the player finally gets to his/her enemies base. He/She can instantly tell by the strong defenses and the installations in its beginning. After getting across a cahotic amount of enemies, projectiles and explosions, the player gets to see a blinking symbol that's basically a signal to alarm him/her. After that, he gets to the boss, which is situated in a highly technologized zone.
 
-See this level's tilemap [8]().
+See this level's tilemap [here](https://github.com/FurryGhoul/prueba/blob/master/Sprites/Maps/Stage%208%20Tilemap.png).
 
 **Sprites:**
 
