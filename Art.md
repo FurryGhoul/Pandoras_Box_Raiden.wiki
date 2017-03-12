@@ -4,7 +4,7 @@ We couldn't find any kind of concept art of the game itself, but we think it cou
 
 **Shadow and Side-scrolling systems:**
 
-A noticeable feature of Raiden is the implementation of shadows, that help the players somewhat determine the height they are flying on, as well as whether if the enemies are on the ground or not. The shadows, however, are not precise, since they don't change at all when elements of the map's heights do.
+A noticeable feature of Raiden is the implementation of shadows, that help the players somewhat determine the height they are flying at, as well as whether if the enemies are on the ground or not. The shadows, however, are not precise, since they don't change at all when elements of the map's heights do.
 
 It also features a small side-scrolling system, which allows the player to have a wider area to move and imposes a sensation of breadth.
 
