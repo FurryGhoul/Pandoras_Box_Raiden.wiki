@@ -1,4 +1,4 @@
 All our sprites were obtained from M.A.M.E. (Multiple Arcade Machine Emulator).
 We found them sorted by different color sets. The enemies that die with one single hit only use their base color set. The ones that die after more than one bullet, however, also use the color set #F, since they turn in a light-purplish tone when they get hit by something. Blue neon sprites and power up's animations use the color set #4, and the “middle sized” and biggest enemies use the color set #C, which utilizes red and yellow tones, since it is used to represent enemies that are about to explode as well as the explosions themselves.
 
-You can find all the sprite sheets [here](https://www.google.es/search?q=pink&safe=strict&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiwyaHauM_SAhWD0xQKHSb-BHQQ_AUIBygC&biw=1536&bih=759#safe=strict&tbm=isch&q=pink+color&*).
+You can find all the sprite sheets [here](https://github.com/FurryGhoul/prueba/tree/master/Sprites).
