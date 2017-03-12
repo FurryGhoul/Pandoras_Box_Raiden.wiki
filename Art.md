@@ -39,6 +39,7 @@ See this level's tilemap [here](https://github.com/FurryGhoul/prueba/blob/master
 **Stage 4:**
 
 Here, the aliens have settled in a kind of destroyed ruins. There is a pipe system that the aliens's turrets can use in order to move, as well as a huge guide system at the end, that is required by the boss to move.
+
 See this level's tilemap [here](https://github.com/FurryGhoul/prueba/blob/master/Sprites/Maps/Stage%204%20Tilemap.png).
 
 **Stage 5:**
