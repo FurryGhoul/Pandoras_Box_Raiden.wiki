@@ -54,13 +54,13 @@ After a short while, he starts flying over a huge one, where he/she can witness 
 
 The two bosses are situated after unintelligible symbols on the ground and a stone ladder, and before what seems to be prehistoric constructions. They blink in multiple colors before starting the fight, and have two human heads each. This set of events might mean that this is not where aliens come from, and can get the player confused. 
 
-See this level's tilemap [6]().
+See this level's tilemap [here](https://github.com/FurryGhoul/prueba/blob/master/Sprites/Maps/Stage%206%20tilemap.png).
 
 **Stage 7:**
 
 This entire level is an alien spaceship, so the player gets to see how advanced the alien's military technology is. The boss is the tip of it, so it splits before fighting.
 
-See this level's tilemap [7]().
+See this level's tilemap [here](https://github.com/FurryGhoul/prueba/blob/master/Sprites/Maps/Stage%207%20tilemap.png).
 
 **Stage 8:**
 
