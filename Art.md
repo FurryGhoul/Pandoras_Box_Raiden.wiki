@@ -14,7 +14,7 @@ Rather than by the colors of the stages, the mood of the game is mostly set by t
 
 **Stage 1:**
 
-The player starts flying over a beach, where nothing seems to have happened. As the enemies start appearing, he/she gets to see calm farmlands, farms and houses, and even cows and people. It displays a natural environment, where aliens basically haven't changed anything. Right before reaching the first boss, though, the player gets to see a huge crashed spaceship, which could be the one that his/her ship's design is based on.
+The player starts flying over a beach, where nothing seems to have happened. As the enemies start appearing, he/she gets to see calm farmlands, farms and houses, and even cows and people. It displays a natural environment, where aliens basically haven't changed anything (apart from some subterranean installations). Right before reaching the first boss, though, the player gets to see a huge crashed spaceship, which could be the one that his/her ship's design is based on.
 
 The player can also notice that aliens have built rails on the ground in order to let the first boss move.
 
@@ -30,13 +30,18 @@ See this level's tilemap [here](https://github.com/FurryGhoul/prueba/blob/master
 
 **Stage 3:**
 
+This level is mainly situated on what it seems to be a port, so the player is overflying water for most of the time. Here, he/she can see how the aliens are setting their installations up, since there are towers with turrets on the top and the boss requires a huge boot system in order to start.
+
 See this level's tilemap [here](https://github.com/FurryGhoul/prueba/blob/master/Sprites/Maps/Stage%203%20Tilemap.png).
 
 **Stage 4:**
 
+Here, the aliens have settled in a kind of destroyed ruins. There is a pipe system that the aliens's turrets can use in order to move, as well as a huge guide system at the end, that is required by the boss to move.
 See this level's tilemap [4]().
 
 **Stage 5:**
+
+There is not much to point out at this level. Metal colors predominate, and the player can see how his enemies are building bases and track systems.
 
 See this level's tilemap [here](https://github.com/FurryGhoul/prueba/blob/master/Sprites/Maps/Stage%205%20Tilemap.png).
 
