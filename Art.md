@@ -1,4 +1,3 @@
-[link name](https://www.google.com){:target="_blank"}
 **Concept art:**
 
 We couldn't find any kind of concept art of the game itself, but we think it could be based on some science fiction films from the 80's, such as the Empire Strikes Back (1980) or The last Starfighter (1984), since it shows a futuristic spaceship (that can shoot lasers) traveling through the space.
