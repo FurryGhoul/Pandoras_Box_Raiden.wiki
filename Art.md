@@ -1,18 +1,18 @@
-Concept art:
+**Concept art:**
 
 We couldn't find any kind of concept art of the game itself, but we think it could be based on some science fiction films from the 80's, such as the Empire Strikes Back (1980) or The last Starfighter (1984), since it shows a futuristic spaceship (that can shoot lasers) traveling through the space.
 
-The shadows:
+**Shadows:**
 
 A noticeable feature of Raiden is the implementation of shadows, that help the players somewhat determine the height they are flying on, as well as whether if the enemies are on the ground or not. The shadows, however, are not precise, since they don't change at all when elements of the map's heights do.
 
-Game mood:
+**Game mood:**
 
 Rather than by the colors of the stages, the mood of the game is mostly set by the explosions, since those cause a sensation of chaos when the outrageous number of enemies start being destroyed in the player's screen.
 
-Stage analysis:
+**Stage analysis:**
 
-Stage 1:
+    **Stage 1:**
 
 The player starts flying over a beach, where nothing seems to have happened. As the enemies start appearing, he/she gets to see calm farmlands, farms and houses, and even cows and people. It displays a natural environment, where aliens basically haven't changed anything. Right before reaching the first boss, though, the player gets to see a huge crashed spaceship, which could be the one that his/her ship's design is based on.
 
@@ -20,31 +20,31 @@ The player can also notice that aliens have built rails on the ground in order t
 
 See this level's tilemap [here](https://github.com/FurryGhoul/prueba/blob/master/Sprites/Maps/Stage%201%20Tilemap.png).
 
-Stage 2:
+    **Stage 2:**
 
 Here, the player gets into a highly urbanized city, where he/she can see how some roads have been destroyed.
 
 See this level's tilemap [2](https://github.com/FurryGhoul/prueba/blob/master/Sprites/Maps/Stage%202%20Tilemap.png).
 
-Stage 3:
+    **Stage 3:**
 
 See this level's tilemap [3](https://github.com/FurryGhoul/prueba/blob/master/Sprites/Maps/Stage%203%20Tilemap.png).
 
-Stage 4:
+    **Stage 4:**
 
-Stage 5:
+    **Stage 5:**
 
 See this level's tilemap [5](https://github.com/FurryGhoul/prueba/blob/master/Sprites/Maps/Stage%205%20Tilemap.png).
 
-Stage 6:
+    **Stage 6:**
 
 See this level's tilemap [6]().
 
-Stage 7:
+    **Stage 7:**
 
 See this level's tilemap [7]().
 
-Stage 8:
+    **Stage 8:**
 
 See this level's tilemap [8]().
 
