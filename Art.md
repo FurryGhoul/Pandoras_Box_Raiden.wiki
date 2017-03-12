@@ -1,10 +1,3 @@
-Sprites:
-
-All our sprites were obtained from M.A.M.E. (Multiple Arcade Machine Emulator).
-We found them sorted by different color sets. The enemies that die with one single hit only use their base color set. The ones that die after more than one bullet, however, also use the color set #F, since they turn in a light-purplish tone when they get hit by something. Blue neon sprites and power up's animations use the color set #4, and the “middle sized” and biggest enemies use the color set #C, which utilizes red and yellow tones, since it is used to represent enemies that are about to explode as well as the explosions themselves.
-
-You can find all the sprite sheets [here](https://github.com/FurryGhoul/prueba/tree/master/Sprites).
-
 Concept art:
 
 We couldn't find any kind of concept art of the game itself, but we think it could be based on some science fiction films from the 80's, such as the Empire Strikes Back (1980) or The last Starfighter (1984), since it shows a futuristic spaceship (that can shoot lasers) traveling through the space.
@@ -29,6 +22,35 @@ See this level's tilemap [here](https://github.com/FurryGhoul/prueba/blob/master
 
 Stage 2:
 
-See this level's tilemap [2](https://github.com/FurryGhoul/prueba/blob/master/Sprites/Maps/Stage%202%20Tilemap.png)
-See this level's tilemap [3](https://github.com/FurryGhoul/prueba/blob/master/Sprites/Maps/Stage%203%20Tilemap.png)
-See this level's tilemap [5](https://github.com/FurryGhoul/prueba/blob/master/Sprites/Maps/Stage%205%20Tilemap.png)
+Here, the player gets into a highly urbanized city, where he/she can see how some roads have been destroyed.
+
+See this level's tilemap [2](https://github.com/FurryGhoul/prueba/blob/master/Sprites/Maps/Stage%202%20Tilemap.png).
+
+Stage 3:
+
+See this level's tilemap [3](https://github.com/FurryGhoul/prueba/blob/master/Sprites/Maps/Stage%203%20Tilemap.png).
+
+Stage 4:
+
+Stage 5:
+
+See this level's tilemap [5](https://github.com/FurryGhoul/prueba/blob/master/Sprites/Maps/Stage%205%20Tilemap.png).
+
+Stage 6:
+
+See this level's tilemap [6]().
+
+Stage 7:
+
+See this level's tilemap [7]().
+
+Stage 8:
+
+See this level's tilemap [8]().
+
+Sprites:
+
+All our sprites were obtained from M.A.M.E. (Multiple Arcade Machine Emulator).
+We found them sorted by different color sets. The enemies that die with one single hit only use their base color set. The ones that die after more than one bullet, however, also use the color set #F, since they turn in a light-purplish tone when they get hit by something. Blue neon sprites and power up's animations use the color set #4, and the “middle sized” and biggest enemies use the color set #C, which utilizes red and yellow tones, since it is used to represent enemies that are about to explode as well as the explosions themselves.
+
+You can find all the sprite sheets [here](https://github.com/FurryGhoul/prueba/tree/master/Sprites).
