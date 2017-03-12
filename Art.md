@@ -23,6 +23,7 @@ See this level's tilemap [here](https://github.com/FurryGhoul/prueba/blob/master
 **Stage 2:**
 
 Here, the player gets into a highly urbanized city, where he/she can see how some roads have been destroyed.
+[This level's boss](https://github.com/FurryGhoul/prueba/blob/master/Sprites/Bosses/Boss%202.png) a hive, since it "shoots" [black and yellow aircrafts](https://github.com/FurryGhoul/prueba/blob/master/Sprites/Enemies/Stage%202/Kamikaze.png) that, instead of shooting, fly towards you at a relatively fast speed in order to crash with you, which looks like a wasp trying to sting someone. This color combination inspires a sensation of danger to the player.
 
 See this level's tilemap [2](https://github.com/FurryGhoul/prueba/blob/master/Sprites/Maps/Stage%202%20Tilemap.png).
 
