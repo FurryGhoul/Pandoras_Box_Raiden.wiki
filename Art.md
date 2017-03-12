@@ -58,9 +58,13 @@ See this level's tilemap [6]().
 
 **Stage 7:**
 
+This entire level is an alien spaceship, so the player gets to see how advanced the alien's military technology is. The boss is the tip of it, so it splits before fighting.
+
 See this level's tilemap [7]().
 
 **Stage 8:**
+
+
 
 See this level's tilemap [8]().
 
