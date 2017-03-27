@@ -1,4 +1,4 @@
-#GAME TITLE
+# GAME TITLE
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/title1.jpg)  
 
