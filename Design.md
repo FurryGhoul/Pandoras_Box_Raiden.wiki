@@ -1,22 +1,22 @@
-#Narrative Structure
+# Narrative Structure
 
 There is no obvious narrative structure. The player knows that from level 6 on, he leaves the Earth and flies to the space, where he keeps fighting the same enemies from Earth. A possibility for the plot is that planet Earth has been invaded by aliens, and humans try to deffend themselves by destroying the alien race, but the plot is open to interpretation. 
 
 The version which is accepted by most of the other webpages that contain raiden information is the following one: "In the year 2090, Earth has suddenly become the target of deranged aliens known as the Cranassians. Following the invasion, the World Alliance Military builds a new cutting-edge weapon, the Raiden Supersonic Attack Fighter. Based on a captured alien craft, it is humanity's only hope for survival." (http://www.deadgoodcomics.co.uk/raiden-arcade/).
 
-##Graph of the plotline
+## Graph of the plotline
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/auygfckjashvjhvc.png)
 
 
-#Analysis of each level
+# Analysis of each level
 
-##Stage 1
-###Physical Layout
+## Stage 1
+### Physical Layout
 
 The level starts in an aircraft in the middle of the sea, but quickly turns into a forest, that by the end is a desert.
 
-###Enemies  
+### Enemies  
 ![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(0).png)  
 **Light shooter**: They appear on the screen, then shoot a bullet towards the player's position and go away. They are killed with one hit and give 130 points.
 
@@ -44,12 +44,12 @@ The level starts in an aircraft in the middle of the sea, but quickly turns into
 ![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(8).png)  
 **Boss 1**: The first boss battle consists of two enormous tanks that shoot bullets from their left, right, down-left and down-right turrets sporadically.  First, the players encounters one tank, and it moves backward following train tracks until he joins another one like him. Then the camera stops and the player has to face two tanks at the same time. Every few seconds the tanks will deliver an attack which consists on a row of bullets that would hit the player one after the other and another row which is perpendicular to the first one and intersects with the first bullet of the first row. They won’t kill the player upon contact as they are in the ground. If the player ignores them, he will pass to the next level eventually after a while. Each of them are killed with 155 hits and give 9660 points. No boss kills the player upon contact.
 
-##Stage 2
-###Physical layout
+## Stage 2
+### Physical layout
 
 The level starts in what seems to be a military base. Then, the player has to pass above a road which is higher than the ground level and some trains go through there.
 
-###Enemies
+### Enemies
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(9).png)  
 
@@ -84,19 +84,19 @@ The level starts in what seems to be a military base. Then, the player has to pa
 
 **Boss 2**: First, he shoots a row of bullets while you still can’t see the enemy. In it's first phase, he shoots spread bullets in a wide line that comes from the middle, then shoots two single shoots that come from his both sides. At the same time he spawns kamikazes. You can destroy the side wings, and the attack that previously was double will be only done by one of the wings, as the other one is destroyed. He will still do the attack from the centre. The centre canon can be also destroyed, and he will not be able to shoot the line of spread bullets, but still will shoot from the wings if the player hasn’t destroyed them previously. When all three parts have been destroyed, the boss will stop spawning kamikazes eventually and will do a multiple circular bullet attack that will fill the screen with a bullet hell or shoot 4 rows of bullets that will curve and be parallel to the top and the bottom of the screen. Mines Wings and the central turret are destroyed with 30 hits. Wings give 730 points each one and the central turret 1100 points. The ship itself dies with 420 shots, and gives 29000 points. No boss kills the player upon contact.
 
-###Repeated enemies
+### Repeated enemies
 
 **Tanks**, 
 **Bonus plane**, 
 **Mega Tank**, 
 **Medium Shooters**
 
-##Stage 3
-###Physical Layout
+## Stage 3
+### Physical Layout
 
 It starts in a military base (music changes), but quickly it becomes what seems to be open sea.
 
-###Enemies
+### Enemies
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(18).png)  
 
@@ -127,18 +127,18 @@ It starts in a military base (music changes), but quickly it becomes what seems 
  
 **Boss 3**: It consists in a giant ship with several turrets. The 8 turrets from the front of the ship are turrets that go in and out and shoot double bullets every time they come out they go in and out every second. You can’t shoot them when they are in. They die with 15 bullets and give 500 points. Behind those turrets, in the middle of the ship, there is one big turret that shoots “V” shaped rows of big bullets, and behind this one, in the left and right of the ship there are turrets that go in and out and shoot circular bursts of not much bullets every 2 seconds. This turrets can’t be shot, and are only destroyed when the whole ship is destroyed. The “big middle turret that shoots V shaped rows of big bullets every 2 seconds” is the core of the boss. When all the “in and out double shooting turrets” are destroyed, or the “big middle turret that shoots V shaped rows of big bullets” takes 300 hits, the boss enters in the second phase, in which 5 cannons form half circle and shot bursts of bullets every 2 seconds. Each cannon can be destroyed individually with 30 hits and give 2000. It will take 100 more hits to the “big middle turret that shoots V shaped rows of big bullets” of the boss in order to take it down. When the boss is down it will give 30000 points. While fighting the boss, “light shooters” and “ship tanks” will also appear. No boss kills the player upon contact.
 
-###Repeated enemies
+### Repeated enemies
 **Tanks**, 
 **Ship Tanks**, 
 **Light shooter**, 
 **Bonus plane**
 
-##Stage 4
-###Physical Layout
+## Stage 4
+### Physical Layout
 
 It starts in the desert (the music changes). Then sometime it becomes a forest and we can see what seesm to be ruins of an ancient culture.
 
-###Enemies
+### Enemies
 ![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(28).png)  
 
 **Heavy disc turrets**: They shoot destroyable bullets every second. They are in the ground so won’t kill the player upon contact. They die with 4 shots and give 180 points.
@@ -168,16 +168,16 @@ It starts in the desert (the music changes). Then sometime it becomes a forest a
 
 **Boss 4**: This boss consists of multiple turrets. There are some moving turrets at left and right side, that go in and out and shoot every 2 seconds rows of 3 bullets towards the player (130 bullets to kill each of them and they give 1780 points) and a big structure that moves up and down with: 2 frontal turrets that shot double rows of destructible projectiles every 2 seconds(they can’t be killed), center left and right turrets that shot 4 single shots in cross or X shaped every 2 seconds(20 bullets to kill them and each one gives 3500 points). Behind those, there are 2 more turrets that shot 3 single shots in arc shape towards the player every 2 seconds (they can’t be shot). In the middle of the  structure there is a shooting point. It takes 150 bullets to destroy it. Once you destroy it, a turret comes out and shoot multiple arc shaped bursts of bullets that can be shot down, left or right. The ones that are thrown down are slightly different and harder to doge. It takes 150 more bullets to kill that big turret, but once destroyed, all the turrets that haven’t been killed before are destroyed and the boss fight ends. Killing the core earns the player 30000 points. No boss kills the player upon contact.
 
-###Repeated enemies
+### Repeated enemies
 **Bonus plane**, 
 **Mines**
 
-##Stage 5
-###Physical layout
+## Stage 5
+### Physical layout
 
 Is a military base with some water zones (the music changes).
 
-###Enemies
+### Enemies
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(35).png)   
 
@@ -203,18 +203,18 @@ Is a military base with some water zones (the music changes).
 
 **Boss 5**: It is a big tank which, at first, has 3 parts that shoot individually. Each side wing has two “In-out turrets”. Each turret performs a double shot every time they come out, and the come out every second. You can shoot them whether they are in or out. Each wing is killed with 60 shots, and once they are killed they give 540 points, each wing is substituted by an “In-out turret” that shoots triple arc shaped bursts every 2 seconds. They are destroyed only when the whole boss is destroyed. The central part is the core of the boss, once it is destroyed, the boss fight ends. It consists of a central turret that shots single bullets every second and 2 in and out turrets in the side that shoot individual bullets every time they come out, and they come out every 2 seconds. It takes 300 hits to destroy the core, and it gives 39880 points. Aside from this, the boss spawns two individual enemies that move by themselves and shoot circular bursts every two seconds. They are killed with 60 hits and give 2060 points. No boss kills the player upon contact.
 
-###Repeated enemies
+### Repeated enemies
 **Bonus plane**, 
 **V tank**, 
 **Long megatank**
 
-##Stage 6
+## Stage 6
 
-###Physical Layout
+### Physical Layout
 
 This level starts in what seems to be a flying aircraft carrier which is destroyed. Then the player goes to the space, where he has to sort some asteroids. When this part ends, the player flies above what seems to be an alien planet. There are fossilized tanks and animals.
 
-###Enemies
+### Enemies
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(41).png)  
 
@@ -232,16 +232,16 @@ This level starts in what seems to be a flying aircraft carrier which is destroy
 
 **Boss 6**: The boss consists of two moving engines that have two heads each one (the 4 heads are the same). The boss always shots single shots towards the player from each head. Each head dies with 100 hits and gives 2500 points. The boss fight ends when all 4 heads are destroyed. No boss kills the player upon contact.
 
-###Repeated enemies
+### Repeated enemies
 **Heavy turret**
 
 
-##Stage 7
+## Stage 7
 
-###Physical layeout
+### Physical layeout
 The level starts in the space in the middle of nowhere. Then the player flies above what seems to be a special base.
 
-###Enemies
+### Enemies
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(5).png)  
 
@@ -257,12 +257,12 @@ The level starts in the space in the middle of nowhere. Then the player flies ab
 
 **Boss 7**: It is a giant ship that has 2 “In-out turrets” in the left and another 2 in the right. They shoot every time they go out, and they go out every 2 seconds and shoot bursts of 3 bullets with no specific shape. Each turrets is destroyed with 100 hits. The boss has two “segments” below as it can be seen in the image, and spawns “spider turrets”. There is a central turret that shots curved rows of bullets. This is the core of the boss and dies with 200 hits. If the core is destroyed the boss fight ends, and the player is given 55000 points. No boss kills the player upon contact.
 
-##Stage 8
+## Stage 8
 
-###Physical layout
+### Physical layout
 The level starts in space, then changes to the enemy base, which is like a mechanical planet. The final boss is part of the machine.
 
-###Enemies
+### Enemies
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/unknown%20(2).png)
 
@@ -280,21 +280,21 @@ Part 3: This part just spawns another “Part 2” whenever this one is destroye
 Part 2: Part two consists of two pieces that are the same, but when one is destroyed, the previous one substitutes it and “Part 3” spawns another one. Both parts 2 shoot a single bullet directed towards the player every second(counting that we have 2 Part 2, there is a total of 4 bullets/second). Every piece dies with 50 hits and gives 400 points. 
 Part 1: This is the core of the boss. In it's first phase he shoots double bullets in cross and X shape once, then after one second it throws V shaped rows of bullets, and then starts the cycle again. This part can be destroyed without destroying parts 2 and 3, and will only do the first phase. However, if parts 2 and 3 are destroyed first, the core will start moving and shooting spiral shaped rows of bullets (partially impossible to doge). Part 1 dies with 675 hits, and gives no points to the player. No boss kills the player upon contact.
  
-#Gameplay
+# Gameplay
 
-##Basic mechanics
+## Basic mechanics
 
 The player is basically able to move, in all the possible directions of a 2D plane; shoot and throw bombs. The player can decide where to be in the screen as long as it is in his sight, and even go a bit further to the left or right in certain situations, but he can't overextend the limits marked by the width of the map and the speed of the scrolling. The player can also shoot or throw bombs. Player's bullets are infinite, and are the basic tool in order to fight enemies. After a short delay after using the bomb, it will explode, creating an area for 3 seconds. In that area, enemy bullets are destroyed, and enemies within the bomb area will take 7 hits of damage.
 
-##Obstacles and objectives
+## Obstacles and objectives
 
 The player will have to face various types of enemies (all of them analised in the *analysis of each level*) that appear from the sides of the screen. If the player colides with an enemy bullet or other enemies that can kill the player by collision, the player's ship will be destroyed, and respawn in the nearest checkpoint. When all extra lives are expended, the game is over. The objective is finishing the game by killing the final boss in the 8th stage.
 
-##Bonus objects and powerups
+## Bonus objects and powerups
 
 The player can catch two types of "good" objects: Bonus objects and powerups.
 
-###Bonus objects
+### Bonus objects
 
 Those are objects which increase the puntuation of the player when the player collides with them:
 
@@ -307,7 +307,7 @@ Those are objects which increase the puntuation of the player when the player co
 ![](https://github.com/FurryGhoul/prueba/blob/master/Its_a_dragon.png)
 
 
-###Powerups
+### Powerups
 
 This objects increase the attack of the player when the player collides with them. They are divided into two categoryes (Misiles and Shots), and each one has two different types. If the same powerup is picked up by the player twice, it will level up, increasing the player's attack power. If you pick a different type of powerup when already having a different one, it conserves it's actual level. If a powerup is picked when already having the maximum level of that powerup, it gives the player 5000 points. The types of power of the different categoryes, change every few seconds if the player doesn't take them. Power ups only appear when certain enemies are killed or certain objects are destroyed, and fly around the screen until the player takes them. If the player ignores it, they disappear after a minute.
 
@@ -375,7 +375,7 @@ This objects increase the attack of the player when the player collides with the
 (If there are no enemies to follow, the misiles go out in a straight line forming an arc)
 
 
-##Controlls
+## Controls
 
 The game consists of 6 imputs: UP, DOWN, LEFT, RIGHT, BUTTON 1 and BUTTON 2. 
 
