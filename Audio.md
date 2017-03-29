@@ -1,6 +1,6 @@
 All the sound names are insterd below, some of them have no name as they couldn't be found in the game itself. The sound from below can be found in the next link in .wav format for the sound effects and .ogg for the music played.  
 **Music and Sound:** [Audio](https://github.com/FurryGhoul/prueba/tree/master/Raiden%20Audio)
-#Music
+# Music
 
 1. Gallantry - Stage 1 and 4 music
 2. Lightning War - Stage 2 and 7 music
@@ -11,7 +11,7 @@ All the sound names are insterd below, some of them have no name as they couldn'
 7. Nickname regist music
 8. Continue? music
 
-#Sound Effects
+# Sound Effects
 
 - raiden-053  
 - raiden-054  
