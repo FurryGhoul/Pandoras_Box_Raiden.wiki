@@ -1,3 +1,7 @@
+# Pandora's Box Project 1: Raiden
+
+![](https://github.com/FurryGhoul/prueba/blob/master/Logo/PB_Logo.jpg)
+
 # GAME TITLE
 
 ![](https://github.com/FurryGhoul/prueba/blob/master/title1.jpg)  
